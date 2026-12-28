@@ -2,7 +2,7 @@ ETSY-BUNDLES - UEBERSICHT
 ============================================================
 
 Bundle_1_Planen_und_Produktivitaet.zip
-Thema: Planen & Produktivitaet | Groesse: 15.02 MB | 11 Pakete
+Groesse: 15.02 MB | 11 Pakete
 ------------------------------------------------------------
   - BulletJournal.zip (1.54 MB)
   - Daily_Weekly_Planer.zip (1.53 MB)
@@ -17,7 +17,7 @@ Thema: Planen & Produktivitaet | Groesse: 15.02 MB | 11 Pakete
   - Homeoffice_Planer.zip (1.04 MB)
 
 Bundle_2_Finanzen_Business_und_Karriere.zip
-Thema: Finanzen, Business & Karriere | Groesse: 9.01 MB | 8 Pakete
+Groesse: 9.01 MB | 8 Pakete
 ------------------------------------------------------------
   - Budgetplaner.zip (1.05 MB)
   - Sparplaner.zip (1.08 MB)
@@ -29,7 +29,7 @@ Thema: Finanzen, Business & Karriere | Groesse: 9.01 MB | 8 Pakete
   - Bewerbungs_Jobplaner.zip (1.04 MB)
 
 Bundle_3_Gesundheit_Pflege_und_Familie.zip
-Thema: Gesundheit, Pflege & Familie | Groesse: 12.16 MB | 9 Pakete
+Groesse: 12.16 MB | 9 Pakete
 ------------------------------------------------------------
   - Blutzuckertagebuch.zip (1.05 MB)
   - Fitness_Schlaf_Tracker.zip (1.05 MB)
@@ -42,7 +42,7 @@ Thema: Gesundheit, Pflege & Familie | Groesse: 12.16 MB | 9 Pakete
   - Barrierefreies_Wohnen.zip (2.10 MB)
 
 Bundle_4_Haushalt_Reisen_und_Sicherheit.zip
-Thema: Haushalt, Reisen & Sicherheit | Groesse: 16.16 MB | 14 Pakete
+Groesse: 16.10 MB | 13 Pakete
 ------------------------------------------------------------
   - Essens_Rezeptplaner.zip (1.04 MB)
   - Familien_Haushaltsordner.zip (1.05 MB)
@@ -56,7 +56,6 @@ Thema: Haushalt, Reisen & Sicherheit | Groesse: 16.16 MB | 14 Pakete
   - Notfall_Sicherheitsordner.zip (1.06 MB)
   - Digitale_Sicherheit_KI.zip (1.56 MB)
   - Lern_Pruefungsplaner.zip (1.05 MB)
-  - Pocket_Security_Book_KDP_Paket.zip (0.06 MB)
   - Eventplaner.zip (1.09 MB)
 
-GESAMT: 42 Pakete in 4 Bundles, alle unter 20 MB.
+GESAMT: 41 Pakete in 4 Bundles, alle unter 20 MB.
