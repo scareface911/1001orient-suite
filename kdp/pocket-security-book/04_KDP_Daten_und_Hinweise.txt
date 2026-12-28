@@ -1,0 +1,32 @@
+1001SAHNE POCKET SECURITY BOOK - EDITION 2027
+KDP DRUCKDATEN
+=====================================
+
+Paket:
+- 01_Innenseiten_KDP_5x8.pdf
+- 02_Cover_KDP_Vollumfang_5x8.pdf
+- 03_Cover_Vorderansicht_5x8.pdf (nur Vorschau)
+
+Technische Daten:
+- Trim Size: 5 x 8 Zoll (12.7 x 20.32 cm)
+- Innenseiten: 120 Seiten, PDF, ohne Beschnitt
+- Innenseiten-Druck: Farbe auf weißem Papier (Color Ink)
+- Buchrücken: 0.27024 Zoll (6.864 mm)
+- Cover: Vollumfang mit 0.125 Zoll Beschnitt rundum
+- Cover-Dateigröße: 10.52024 x 8.25 Zoll (267.214 x 209.550 mm)
+- Barcode-Fläche auf der Rückseite freigehalten (weiß)
+- Empfohlenes Cover-Finish: matt oder glänzend
+
+Wichtig für KDP:
+1. Im KDP-Dashboard ein Paperback mit Trim Size 5 x 8 Zoll anlegen.
+2. Papier: weiß; Tinte: FARBE (Color Ink) für Innenleben und Cover.
+3. Die 120 Seiten als Manuscript hochladen.
+4. Das Vollumfang-Cover als Cover hochladen.
+5. Vor der Veröffentlichung den KDP Print Previewer prüfen.
+
+Hinweis:
+Der Buchrücken wurde mit 120 Seiten x 0.002252 Zoll berechnet
+(weißes Papier, Farbdruck). Ändern sich Seitenzahl, Papier oder
+Druckart, muss das Cover neu berechnet werden.
+Die Vorderansicht ist nur eine Vorschau und nicht das KDP-Druckcover.
+Marke: 1001Sahne - Edition 2027.
