@@ -5,7 +5,7 @@ PAGE_W = 360
 PAGE_H = 576
 TOTAL_PAGES = 120
 
-INK = (0.07, 0.07, 0.08)
+INK = (0.0, 0.0, 0.0)
 PAPER = (1.0, 0.985, 0.96)
 WHITE = (1.0, 1.0, 1.0)
 PINK = (1.0, 0.20, 0.55)
@@ -14,13 +14,14 @@ YELLOW = (1.0, 0.84, 0.25)
 PALE_PINK = (1.0, 0.90, 0.95)
 PALE_TURQUOISE = (0.88, 0.98, 0.98)
 PALE_YELLOW = (1.0, 0.97, 0.82)
-GREY = (0.40, 0.40, 0.43)
-LIGHT_GREY = (0.86, 0.86, 0.87)
+GREY = (0.40, 0.40, 0.40)
+LIGHT_GREY = (0.86, 0.86, 0.86)
 
 ACCENTS = {
     "pink": (PINK, PALE_PINK),
     "turquoise": (TURQUOISE, PALE_TURQUOISE),
     "yellow": (YELLOW, PALE_YELLOW),
+    "mono": (INK, LIGHT_GREY),
 }
 
 
@@ -43,7 +44,7 @@ PAGES = []
 
 add("ZACK! WEG DAMIT!", "DER ABO- & VERTRAGS-KILLER", [
     "Weniger Abbuchen. Mehr Leben.",
-    "Dein pocketgroßes Werkbuch für Abos, Verträge und Tarifwechsel.",
+    "Für alle, die ihr Geld lieber selbst bestimmen.",
 ], fields=["Name", "Startdatum"], accent="pink", mascot=True, style="cover")
 
 add("Kleingedrucktes, groß erklärt", "IMPRESSUM & HINWEISE", [
@@ -51,45 +52,46 @@ add("Kleingedrucktes, groß erklärt", "IMPRESSUM & HINWEISE", [
     "Adresse: [Adresse]",
     "Kontakt: [E-Mail oder Website]",
     "Version 1.0 | 120 Seiten | Format 127 × 178 mm",
-    "Dieses Werkbuch gibt allgemeine Orientierung und ersetzt keine Rechts-, Steuer- oder Finanzberatung. Kündigungsfristen, Tarife und Anbieterbedingungen können sich ändern. Prüfe die aktuellen Informationen deines Vertrags.",
+    "Dieses Buch gibt allgemeine Orientierung und ersetzt keine Rechts-, Steuer- oder Finanzberatung. Kündigungsfristen, Tarife und Anbieterbedingungen können sich ändern. Prüfe die aktuellen Informationen deines Vertrags.",
 ], accent="turquoise")
 
 add("So funktioniert's", "DEIN STARTPAKET", [
     "- Nimm dir 20 Minuten und einen Stift.",
     "- Halte die letzten drei Kontoauszüge bereit.",
     "- Wähle ein Monatsziel, zum Beispiel 30 Euro gespart.",
-    "- Arbeite die Seiten der Reihe nach oder springe direkt zum Quick Win.",
+    "- Arbeite die Seiten der Reihe nach oder springe direkt zum ersten Move.",
 ], note="Kein Perfektionsdruck. Ein ehrlicher Eintrag schlägt zehn schöne, aber falsche.", accent="yellow")
 
-add("Dein Deal mit dir", "VOR DEM ERSTEN ZACK", [
-    "Ich schaue meine wiederkehrenden Zahlungen an.",
-    "Ich kündige ohne Drama und bewahre Nachweise auf.",
-    "Ich gebe gespartes Geld sofort einem echten Ziel zu.",
-], fields=["Mein Ziel", "Unterschrift", "Datum"], accent="pink")
+add("Welcher Abo-Typ bist du?", "REALITY-CHECK", [
+    "1. Free Trial gesehen: sofort starten, vergleichen oder ignorieren?",
+    "2. Dein Kontoauszug: aufgeräumt oder Abo-Dschungel?",
+    "3. Neues Abo? Nur mit Plan oder spontan?",
+    "4. Kündigen: sofort erledigt oder auf später verschoben?",
+], fields=["Dein Abo-Typ", "Dein nächster Move"], accent="pink")
 
 add("01 / DEIN ABO-RADAR", "BESTANDSAUFNAHME", [
     "Ziel dieser Seite: Du erkennst, was tatsächlich monatlich abbucht.",
     "Gehe die Kategorien ruhig durch. Auch kleine Beträge zählen.",
-], note="Dein Abo-OS beginnt mit Sicht, nicht mit Scham.", accent="pink", mascot=True, style="section")
+], note="Dein Abo-Check beginnt mit Sicht, nicht mit Scham.", accent="pink", mascot=True, style="section")
 
 add("Dein Abo-Radar", "KATEGORIEN ABHAKEN", [
     "[ ] Video-Streaming",
     "[ ] Musik und Podcasts",
-    "[ ] Apps und Software",
-    "[ ] Fitness und Wellness",
+    "[ ] Gaming und In-Game-Käufe",
+    "[ ] Apps, Cloud und Software",
+    "[ ] Social Media und News",
+    "[ ] Fitness, Dating und Lifestyle",
+    "[ ] Shopping und Lieferdienste",
     "[ ] Handy und Internet",
-    "[ ] Cloud und Speicher",
-    "[ ] Nachrichten und Magazine",
-    "[ ] Games und In-Game-Käufe",
     "[ ] Strom, Gas und Versicherungen",
-    "[ ] Clubs, Mitgliedschaften und Sonstiges",
+    "[ ] Clubs und Sonstiges",
 ], note="Was nicht in der Liste steht, kommt auf die nächste Tracker-Seite.", accent="turquoise")
 
-add("Die True-Cost-Regel", "RECHNE WIE EIN PRODUCT MANAGER", [
-    "Monatlicher True Cost = Monatsbetrag + Jahresbetrag ÷ 12 + wiederkehrende Extras.",
+add("Was kostet dich das wirklich?", "DEIN GELD-CHECK", [
+    "Wirklicher Monatspreis = Monatsbetrag + Jahresbetrag ÷ 12 + Extras.",
     "Beispiel: 8 Euro im Monat plus 96 Euro im Jahr ergeben 16 Euro monatlich.",
     "Notiere den Betrag so, wie er wirklich von deinem Konto abgeht.",
-], fields=["Mein True Cost", "Rechnung"], accent="yellow")
+], fields=["Mein wirklicher Preis", "Rechnung"], accent="yellow")
 
 add("Kontoauszug-Safari", "LETZTE DREI MONATE", [
     "- Markiere wiederkehrende Abbuchungen.",
@@ -128,10 +130,10 @@ add("Jahresabofalle", "VERLÄNGERUNG IM BLICK", [
     "Trage Bestellung, Verlängerung und letzte Kündigungsmöglichkeit ein.",
 ], fields=["Anbieter", "Bestelldatum", "Verlängerung", "Letzte Kündigungsmöglichkeit"], accent="turquoise")
 
-add("Dein erster Quick Win", "EINE ERLEICHTE KÜNDIGUNG", [
+add("Dein erster Move", "ERSTER SIEG", [
     "Wähle einen Vertrag, den du sofort kündigen kannst.",
-    "Kleiner Sieg, klare Wirkung: Du beendest den ersten Zack-Moment.",
-], fields=["Anbieter", "Kündigungsfrist", "Geplanter Termin", "Gesparter Betrag"], note="Quick Win zuerst. Der Rest wird leichter.", accent="yellow", mascot=True)
+    "Ein einfacher Vertrag raus, sofort mehr Kontrolle.",
+], fields=["Anbieter", "Kündigungsfrist", "Geplanter Termin", "Gesparter Betrag"], note="Erster Sieg zuerst. Der Rest wird leichter.", accent="yellow", mascot=True)
 
 add("02 / FRISTEN IM GRIFF", "KÜNDIGUNGS-KALENDER", [
     "Trage für jeden Vertrag die letzte Kündigungsmöglichkeit ein.",
@@ -158,7 +160,7 @@ for index, (first, second) in enumerate(calendar_pairs):
 add("Fristen-Falle", "DREI HÄUFIGE FALLEN", [
     "- Kündigungsfrist endet am letzten Tag der Vertragslaufzeit.",
     "- Der Zugang bei der Firma zählt, nicht nur das Absendedatum.",
-    "- Automatisch verlängernde Verträge brauchen einen festen Reminder.",
+    "- Automatisch verlängernde Verträge brauchen eine feste Erinnerung.",
 ], note="Im Zweifel früher kündigen und den Eingangsnachweis behalten.", accent="yellow")
 
 add("Kündigungsdatum berechnen", "MIT PUFFER PLANEN", [
@@ -166,7 +168,7 @@ add("Kündigungsdatum berechnen", "MIT PUFFER PLANEN", [
     "Beispiel: Ende 31. Juli, eine Frist von einem Monat, zwei zusätzliche Tage Puffer: spätestens 28. Juni.",
 ], fields=["Vertragsende", "Kündigungsfrist", "Mein Versandtermin"], accent="pink")
 
-add("Reminder-System", "DREI ERINNERUNGEN", [
+add("Erinnerungssystem", "DREI ERINNERUNGEN", [
     "- Erste Erinnerung: vier Wochen vorher.",
     "- Zweite Erinnerung: zwei Wochen vorher.",
     "- Letzte Erinnerung: eine Woche vorher.",
@@ -180,13 +182,13 @@ add("Vertragslaufzeit entziffern", "BEGRIFFE CHECKEN", [
 ], note="Formulierungen im Vertrag haben Vorrang vor pauschalen Aussagen.", accent="pink")
 
 add("Frist verpasst?", "PLAN B", [
-    "- Vertrag bis zum regulären Ende nutzen und nächsten Reminder setzen.",
+    "- Vertrag bis zum regulären Ende nutzen und nächste Erinnerung setzen.",
     "- Anbieter um eine Kulanz oder ein Sonderkündigungsrecht bitten.",
     "- Alternativen vergleichen, bevor du etwas Neues abschließt.",
     "- Keine vorschnellen Doppelverträge.",
-], fields=["Anbieter", "Neues Enddatum", "Nächster Reminder"], accent="turquoise")
+], fields=["Anbieter", "Neues Enddatum", "Nächste Erinnerung"], accent="turquoise")
 
-add("03 / KÜNDIGEN OHNE DRAMA", "DEIN KÜNDIGUNGS-SOP", [
+add("03 / KÜNDIGEN OHNE DRAMA", "DEIN KÜNDIGUNGS-PLAN", [
     "Ziel: Klar, kurz, nachweisbar.",
     "Nutze eine Vorlage, passe sie an und versende über einen Kanal mit Nachweis.",
 ], note="Höflich bleibt optional. Eindeutig ist Pflicht.", accent="pink", mascot=True, style="section")
@@ -242,10 +244,10 @@ add("Anruf-Skript", "KUNDENSERVICE", [
 add("Chat-Skript", "KUNDENSERVICE", [
     "Hallo, ich möchte meinen Vertrag [Produkt] mit der Kundennummer [Nummer] zum [Datum] kündigen.",
     "Bitte senden Sie mir die Bestätigung und das Enddatum im Chat oder per E-Mail.",
-    "Falls eine Retention nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.",
+    "Falls ein Binding-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.",
 ], accent="pink")
 
-add("Retention-Angebot?", "DEIN FILTER", [
+add("Binding-Angebot?", "DEIN FILTER", [
     "- Nutze ich das Angebot in den nächsten drei Monaten?",
     "- Ist der neue Preis wirklich besser als ein Wechsel?",
     "- Bleibt die Kündigungsmöglichkeit klar dokumentiert?",
@@ -289,14 +291,14 @@ for start in (1, 5):
         "widths": [0.34, 0.22, 0.22, 0.22],
     }, accent="pink" if start == 1 else "turquoise")
 
-add("04 / SPAREN OHNE SPARMODUS", "DEIN GELD-OS", [
+add("04 / SPAREN OHNE SPARMODUS", "DEIN GELD-DEAL", [
     "Sparen soll sich nicht wie Verzicht anfühlen, sondern wie Kontrolle.",
     "Lege ein konkretes Ziel fest und überweise den Effekt sofort.",
 ], note="Der beste Spartipp ist einer, den du beibehaltst.", accent="pink", mascot=True, style="section")
 
-add("Dein Spartarget", "MONATSZIEL", [
+add("Dein Sparziel", "MONATSZIEL", [
     "Wähle einen Betrag, der zu deinem Leben passt.",
-    "Formel: bisherige True Costs minus neue True Costs = monatlicher Effekt.",
+    "Formel: bisherige Abo-Kosten minus neue Abo-Kosten = monatlicher Effekt.",
 ], fields=["Monatsziel", "Sparkonto oder Topf", "Übertragung am"], accent="yellow")
 
 add("Deine Abo-Jahresrechnung", "JAHRESKOSTEN SICHTBAR", [
@@ -305,7 +307,7 @@ add("Deine Abo-Jahresrechnung", "JAHRESKOSTEN SICHTBAR", [
 ], fields=["Monatsbeträge summiert", "Jahresbeträge summiert", "Gesamte Jahreskosten"], accent="pink")
 
 add("Kosten pro Nutzung", "WERT STATT PREIS", [
-    "Kosten pro Nutzung = True Cost ÷ tatsächliche Nutzungen im Zeitraum.",
+    "Kosten pro Nutzung = wirklicher Preis ÷ tatsächliche Nutzungen im Zeitraum.",
     "Beispiel: 12 Euro und zwei Nutzungen bedeuten sechs Euro pro Nutzung.",
 ], table={
     "headers": ["Angebot", "Kosten", "Nutzungen", "Pro Nutzung"],
@@ -313,7 +315,7 @@ add("Kosten pro Nutzung", "WERT STATT PREIS", [
     "widths": [0.34, 0.20, 0.22, 0.24],
 }, accent="turquoise")
 
-add("Teilen ohne Ärger", "FAMILY & TEAM PLANS", [
+add("Teilen ohne Ärger", "FAMILY PLAN CHECK", [
     "- Ist Mehrnutzerfreigabe ausdrücklich erlaubt?",
     "- Sind die Gesamtkosten nach Aufteilung wirklich niedriger?",
     "- Sind Daten, Käufe und Zugänge klar geregelt?",
@@ -329,9 +331,9 @@ add("Pause statt Kill?", "OPTIONEN PRÜFEN", [
     "- Kosten während der Pause?",
     "- Daten bleiben erhalten?",
     "- Automatische Verlängerung während der Pause?",
-], fields=["Angebot", "Pause möglich", "Kosten", "Reminder"], accent="turquoise")
+], fields=["Angebot", "Pause möglich", "Kosten", "Erinnerung"], accent="turquoise")
 
-add("Downgrade statt Delete", "KLEINER TARIF", [
+add("Günstiger statt raus", "KLEINER TARIF", [
     "Prüfe, ob ein günstigerer Tarif deine benötigten Features abdeckt.",
     "Vergleiche Preis, Limits und Kündigungsbedingungen.",
 ], fields=["Aktueller Tarif", "Günstigerer Tarif", "Ersparnis"], accent="yellow")
@@ -376,20 +378,20 @@ add("Impuls-Käufe", "DIE 24-STUNDEN-REGEL", [
     "Vergleiche den Preis mit einem bestehenden Angebot.",
 ], fields=["Mein Impuls", "Mein späterer Beschluss"], accent="yellow")
 
-add("No-Spend-Weekend", "WOCHENEND-CHALLENGE", [
+add("Kauf-Stopp-Wochenende", "WOCHENEND-CHALLENGE", [
     "Ein Wochenende ohne neue Abos und Impulskäufe.",
     "Nutze bestehende Angebote statt etwas Neues zu kaufen.",
     "Notiere den gesparten Betrag am Sonntag.",
 ], fields=["Gespart", "Was ich stattdessen getan habe"], accent="pink")
 
-add("Spar-Erfolg", "SOFORT ÜBERWEISEN", [
+add("Sparerfolg", "SOFORT ÜBERWEISEN", [
     "Überweise den gesparten Betrag direkt nach der Kündigung oder dem Wechsel.",
     "Ein fixer Topf macht den Effekt sichtbar.",
 ], fields=["Betrag", "Topf", "Datum"], note="Beobachteter Effekt motiviert den nächsten Zack.", accent="turquoise", mascot=True)
 
-add("05 / TARIFE WECHSELN", "STROM, GAS, HANDY & MEHR", [
+add("05 / TARIFE & MITGLIEDSCHAFTEN", "STROM, GAS, HANDY & MEHR", [
     "Wechsel nicht nur nach Werbung, sondern nach Verbrauch und Gesamtkosten.",
-    "Nutze diese Seiten als dein Tarif-Wechsel-Playbook.",
+    "Nutze diese Seiten als dein Tarif-Wechsel-Plan.",
 ], accent="pink", mascot=True, style="section")
 
 add("Dein Verbrauch notieren", "DATEN VOR VERGLEICH", [
@@ -424,7 +426,7 @@ add("Heizen & Verbrauch", "VERBRAUCH VOR TARIF", [
     "- Vergleichswerte nur mit ähnlichem Verbrauch nutzen.",
 ], lines=3, accent="pink")
 
-add("Handyvertrag entwirren", "DATEN, GESCHWINDIGKEIT & GERÄT", [
+add("Handy-Abo entwirren", "DATEN, GESCHWINDIGKEIT & GERÄT", [
     "- Reicht dein Datenvolumen wirklich?",
     "- Gilt nach Verbrauch eine Drosselung?",
     "- Ist ein neues Gerät finanziert oder geleast?",
@@ -475,7 +477,7 @@ add("Versicherungs-Lücken-Check", "VOR DEM WECHSEL", [
     "- Passt die Versicherung zu deinem aktuellen Leben?",
 ], fields=["Offene Frage", "Antwort oder Fachkontakt"], accent="yellow")
 
-add("Mitgliedschaften & Clubs", "WEITERE LAUFENDE ZAHLUNGEN", [
+add("Gaming, Clubs & Mitgliedschaften", "WEITERE LAUFENDE ZAHLUNGEN", [
     "Erfasse auch Zahlungen, die nicht klassisch als Abo gelten.",
 ], table={
     "headers": ["Anbieter", "Betrag", "Intervall", "Aktion"],
@@ -483,7 +485,7 @@ add("Mitgliedschaften & Clubs", "WEITERE LAUFENDE ZAHLUNGEN", [
     "widths": [0.34, 0.18, 0.20, 0.28],
 }, accent="pink")
 
-add("Sonstige wiederkehrende Zahlungen", "DER LANGE SCHWANZ", [
+add("Domains, Parking & Co.", "DER LANGE SCHWANZ", [
     "Prüfe Speicher, Software, Domains, Parkgebühren und Mitgliedsbeiträge.",
 ], table={
     "headers": ["Zahlung", "Betrag", "Intervall", "Aktion"],
@@ -491,54 +493,54 @@ add("Sonstige wiederkehrende Zahlungen", "DER LANGE SCHWANZ", [
     "widths": [0.34, 0.18, 0.20, 0.28],
 }, accent="turquoise")
 
-add("06 / 30-TAGE-KILLER-PLAN", "DEIN SPRINT", [
-    "Woche 1: Sicht schaffen und Quick Win.",
+add("06 / 30 TAGE WENIGER ABO-STRESS", "DEIN 30-TAGE-DEAL", [
+    "Woche 1: Sicht schaffen und ersten Move machen.",
     "Woche 2: Kündigen, dokumentieren und sparen.",
     "Woche 3: Tarife und Verträge optimieren.",
     "Woche 4: Kontrollieren und System etablieren.",
 ], note="Pro Tag reichen 15 bis 30 Minuten.", accent="pink", mascot=True, style="section")
 
 challenge_pages = [
-    (1, "Setup & Ziel", "Nimm dir das Werkbuch, wähle dein Spartarget und lege deinen Stift bereit.", "Mein Ziel"),
+    (1, "Start & Ziel", "Nimm dir das Buch, wähle dein Sparziel und lege deinen Stift bereit.", "Mein Ziel"),
     (2, "Kontoauszug-Safari", "Gehe die letzten drei Kontoauszüge durch und markiere wiederkehrende Zahlungen.", "Neue Funde"),
     (3, "Abo-Inventur Teil 1", "Trage die ersten neun Verträge mit Betrag, Intervall und Frist ein.", "Erfasste Verträge"),
     (4, "Abo-Inventur Teil 2", "Ergänze die restlichen Verträge und prüfe doppelte oder kleine Beträge.", "Erfasste Verträge"),
-    (5, "Fristen und Reminder", "Trage alle Kündigungsfristen in deinen Kalender und setze erste Erinnerungen.", "Eingetragene Fristen"),
-    (6, "Quick Win", "Kündige einen einfachen Vertrag und speichere den Versandnachweis.", "Gesparter Betrag"),
-    (7, "Wochen-Review", "Prüfe offene Punkte, überweise gespartes Geld und plane die nächste Aktion.", "Wocheneffekt"),
+    (5, "Fristen und Erinnerungen", "Trage alle Kündigungsfristen in deinen Kalender und setze erste Erinnerungen.", "Eingetragene Fristen"),
+    (6, "Erster Move", "Kündige einen einfachen Vertrag und speichere den Versandnachweis.", "Gesparter Betrag"),
+    (7, "Wochen-Check", "Prüfe offene Punkte, überweise gespartes Geld und plane die nächste Aktion.", "Wocheneffekt"),
     (8, "Vorlagen fertigmachen", "Passe E-Mail oder Briefvorlage an und sammle Kontaktdaten.", "Vorbereitete Verträge"),
     (9, "Kündigungen Teil 1", "Versende die nächsten zwei Kündigungen und sichere die Bestätigungen.", "Versendete Kündigungen"),
     (10, "Kündigungen Teil 2", "Schließe die restlichen geplanten Kündigungen ab.", "Bestätigte Kündigungen"),
-    (11, "Retention abgehandelt", "Entscheide sachlich über Angebote und dokumentiere deinen Beschluss.", "Entscheidungen"),
+    (11, "Binding-Angebot checken", "Entscheide sachlich über Angebote und dokumentiere deinen Beschluss.", "Entscheidungen"),
     (12, "Nachweise & Zugang", "Sichere Bestätigungen, Datenexporte und wichtige Zugänge.", "Offene Dokumente"),
-    (13, "Spar-Transfer", "Überweise die gesparten Beträge auf dein Sparkonto.", "Überwiesener Betrag"),
-    (14, "Sprint-Review", "Vergleiche Ist-Zustand und Ziel. Wähle die drei wichtigsten Restpunkte.", "Drei Restpunkte"),
+    (13, "Spar-Überweisung", "Überweise die gesparten Beträge auf dein Sparkonto.", "Überwiesener Betrag"),
+    (14, "Halbzeit-Check", "Vergleiche Ist-Zustand und Ziel. Wähle die drei wichtigsten Restpunkte.", "Drei Restpunkte"),
     (15, "Stromtarif-Check", "Vergleiche Grundpreis, Arbeitspreis und Laufzeit mit deinem Verbrauch.", "Nächster Tarifschritt"),
     (16, "Handy-Check", "Prüfe Datenvolumen, Drosselung, Gerät und Kündigungsfrist.", "Handy-Entscheidung"),
     (17, "Internet & TV", "Vergleiche Geschwindigkeit, Pakete, Installation und Umzugskonditionen.", "Internet-Entscheidung"),
     (18, "Versicherungen & Clubs", "Prüfe doppelte Deckungen, Lücken und nicht klassische Mitgliedschaften.", "Offene Prüfungen"),
-    (19, "Verbleibendes optimieren", "Downgrade, pausiere oder kündige die verbleibenden weniger genutzten Angebote.", "Optimierte Verträge"),
+    (19, "Verbleibendes optimieren", "Wechsle zu einem günstigeren Tarif, pausiere oder kündige die weniger genutzten Angebote.", "Optimierte Verträge"),
     (20, "Jahresverträge", "Prüfe Verlängerungstermine und entscheide vor der automatischen Verlängerung.", "Jahresentscheidungen"),
-    (21, "Reminder-System", "Richte für alle verbleibenden Verträge drei Erinnerungen ein.", "Aktive Erinnerungen"),
+    (21, "Erinnerungssystem", "Richte für alle verbleibenden Verträge drei Erinnerungen ein.", "Aktive Erinnerungen"),
     (22, "Wechsel oder verhandeln", "Starte passende Tarifwechsel oder bitte um bessere Konditionen für Bestandskunden.", "Gestartete Wechsel"),
     (23, "Rest kündigen", "Beende die letzten beschlossenen Verträge und sichere den Nachweis.", "Beendete Verträge"),
     (24, "Dokumente ordnen", "Lege einen Ordner für Verträge, Kündigungen und Bestätigungen an.", "Vollständiger Ordner"),
-    (25, "Effekt berechnen", "Vergleiche True Costs vorher und nachher und berechne den Jahreseffekt.", "Monatseffekt"),
-    (26, "Nächste Review setzen", "Lege den nächsten monatlichen Check in deinen Kalender.", "Nächster Check"),
+    (25, "Effekt berechnen", "Vergleiche deine Abo-Kosten vorher und nachher und berechne den Jahreseffekt.", "Monatseffekt"),
+    (26, "Nächsten Check setzen", "Lege den nächsten monatlichen Check in deinen Kalender.", "Nächster Check"),
     (27, "Family & Friends", "Teile nützliche Vorlagen mit Personen, die denselben Check brauchen.", "Geteilte Ressourcen"),
-    (28, "No-New-Subs", "Verzichte an einem Tag auf neue Abos und nutze bestehende Angebote.", "Vermiedene Käufe"),
-    (29, "Final Audit", "Prüfe Tracker, Kontobewegungen, Bestätigungen und offene Fristen.", "Offene Punkte"),
-    (30, "Feier & nächster Level", "Feiere den Effekt, überweise das Geld und starte das monatliche System.", "Nächstes Ziel"),
+    (28, "Ein Tag ohne neues Abo", "Verzichte an einem Tag auf neue Abos und nutze bestehende Angebote.", "Vermiedene Käufe"),
+    (29, "Finale Kontrolle", "Prüfe Tracker, Kontobewegungen, Bestätigungen und offene Fristen.", "Offene Punkte"),
+    (30, "Feier & nächster Check", "Feiere den Effekt, überweise das Geld und starte das monatliche System.", "Nächstes Ziel"),
 ]
 for number, title, task, field in challenge_pages:
-    add(f"Tag {number}: {title}", f"30-TAGE-SPRINT / TAG {number:02d}", [task], fields=[field, "Erledigt am"], accent="turquoise" if number % 2 == 0 else "pink")
+    add(f"Tag {number}: {title}", f"30-TAGE-CHECK / TAG {number:02d}", [task], fields=[field, "Erledigt am"], accent="turquoise" if number % 2 == 0 else "pink")
 
-add("07 / DEIN SYSTEM FÜR DANACH", "MONATLICHES ABO-OS", [
+add("07 / DEIN CHECK FÜR DANACH", "MONATLICHER ABO-CHECK", [
     "Einmal etabliert, braucht dein System nur noch einen kurzen monatlichen Check.",
     "Neue Verträge kommen sofort in denselben Tracker.",
 ], note="Kontrolle ist leichter als Dauerdisziplin.", accent="pink", mascot=True, style="section")
 
-add("Master-Abo-Liste", "DEIN ZENTRALER TRACKER", [
+add("Deine Abo-Liste", "DEIN ZENTRALER TRACKER", [
     "Nutze diese Liste für den monatlichen Check.",
 ], table={
     "headers": ["Anbieter", "Betrag", "Frist", "Status"],
@@ -548,7 +550,7 @@ add("Master-Abo-Liste", "DEIN ZENTRALER TRACKER", [
 
 add("Kosten vorher & nachher", "DEIN WIRKUNGSNACHWEIS", [
     "Trage die Summen aus deiner Abo-Jahresrechnung ein.",
-], fields=["True Costs vorher monatlich", "True Costs nachher monatlich", "Monatseffekt", "Jahreseffekt"], accent="pink")
+], fields=["Abo-Kosten vorher monatlich", "Abo-Kosten nachher monatlich", "Monatseffekt", "Jahreseffekt"], accent="pink")
 
 add("Kündigungsbelege", "ALLES AN EINEM ORT", [
     "[ ] Bestätigung der Kündigung",
@@ -571,33 +573,33 @@ add("Notizen: Kundenkontakt", "PROTOKOLL", [
 ], lines=8, accent="pink")
 
 add("Notizen: Fristen", "KEIN TERMIN VERPASSEN", [
-    "Nutze diese Seite für zusätzliche Fristen und Reminder.",
+    "Nutze diese Seite für zusätzliche Fristen und Erinnerungen.",
 ], lines=8, accent="turquoise")
 
 add("Ideen für später", "PARKPLATZ", [
     "Notiere Ideen, Vergleiche und nächste Projekte.",
 ], lines=8, accent="yellow")
 
-add("Monthly-Abo-Budget", "DEIN RAHMEN", [
+add("Monatsbudget für Abos", "DEIN RAHMEN", [
     "Lege fest, wie viel du bewusst für digitale und vertragliche Leistungen ausgeben willst.",
-], fields=["Budget pro Monat", "Aktuelle True Costs", "Verbleibender Betrag", "Nächstes Ziel"], accent="pink")
+], fields=["Budget pro Monat", "Aktuelle Abo-Kosten", "Verbleibender Betrag", "Nächstes Ziel"], accent="pink")
 
 add("Monatlicher Check-in", "15 MINUTEN", [
     "- Neue Abbuchungen kontrollieren.",
-    "- Fristen und Reminder prüfen.",
+    "- Fristen und Erinnerungen prüfen.",
     "- Offene Bestätigungen sammeln.",
-    "- Spartarget und Sparkonto kontrollieren.",
+    "- Sparziel und Sparkonto kontrollieren.",
 ], fields=["Datum", "Offene Punkte", "Nächste Aktion"], note="Ein kurzer Check pro Monat hält das System stabil.", accent="turquoise")
 
-add("15-Minuten-Monats-Check", "DEIN MINI-SOP", [
+add("15-Minuten-Monats-Check", "DEIN MINI-CHECK", [
     "[ ] Minute 0–3: Tracker aktualisieren",
     "[ ] Minute 3–6: Kontoauszug prüfen",
     "[ ] Minute 6–9: Fristen kontrollieren",
     "[ ] Minute 9–12: Belege und offene Punkte",
-    "[ ] Minute 12–15: Spartarget und nächsten Schritt",
+    "[ ] Minute 12–15: Sparziel und nächsten Schritt",
 ], accent="yellow")
 
-add("Mein Manifest", "KEIN RÜCKWEG ZUM AUTOPILOTEN", [
+add("Mein Manifest", "MEIN GELD. MEINE REGELN.", [
     "Ich lasse nicht zu, dass Verträge unbemerkt mit mir gehen.",
     "Ich prüfe, kündige, vergleiche und dokumentiere.",
     "Ich gebe gespartes Geld einem Ziel, nicht einem weiteren Abo.",
@@ -607,7 +609,7 @@ add("Mein Manifest", "KEIN RÜCKWEG ZUM AUTOPILOTEN", [
 add("Dein nächstes Abo hat keine Chance.", "ZACK! WEG DAMIT!", [
     "Bestand aufgenommen. Fristen im Griff. Verträge gekündigt. Tarife optimiert.",
     "Dein monatlicher Check startet bei Seite 117.",
-], fields=["Nächster Check", "Mein Spartarget"], note="Kleiner Zack. Klarer Effekt. Nächstes Mal gleich noch einmal.", accent="turquoise", mascot=True, style="final")
+], fields=["Nächster Check", "Mein Sparziel"], note="Kleiner Zack. Klarer Effekt. Nächstes Mal gleich noch einmal.", accent="turquoise", mascot=True, style="final")
 
 assert len(PAGES) == TOTAL_PAGES, len(PAGES)
 
@@ -709,8 +711,9 @@ def draw_wrapped(commands, x, y, value, size, max_width, leading, font="F1", col
     return y
 
 
-def draw_mascot(commands, x, y, scale=1.0):
+def draw_mascot(commands, x, y, scale=1.0, mono=False):
     r = 22 * scale
+    card_color = LIGHT_GREY if mono else TURQUOISE
     polygon([(x - 16 * scale, y + 15 * scale), (x - 20 * scale, y + 34 * scale), (x - 5 * scale, y + 21 * scale)], INK)
     polygon([(x + 16 * scale, y + 15 * scale), (x + 20 * scale, y + 34 * scale), (x + 5 * scale, y + 21 * scale)], INK)
     commands.append(circle(x, y, r, INK))
@@ -719,7 +722,7 @@ def draw_mascot(commands, x, y, scale=1.0):
     commands.append(circle(x - 7 * scale, y + 6 * scale, 2 * scale, INK))
     commands.append(circle(x + 9 * scale, y + 6 * scale, 2 * scale, INK))
     commands.append(rect(x - 11 * scale, y - 11 * scale, 22 * scale, 8 * scale, WHITE))
-    commands.append(rect(x - 15 * scale, y - 9 * scale, 30 * scale, 5 * scale, TURQUOISE))
+    commands.append(rect(x - 15 * scale, y - 9 * scale, 30 * scale, 5 * scale, card_color))
     commands.append(line(x - 8 * scale, y - 7 * scale, x + 8 * scale, y - 7 * scale, INK, 1.2 * scale))
     commands.append(line(x - 20 * scale, y - 2 * scale, x - 30 * scale, y - 12 * scale, INK, 3 * scale))
     commands.append(line(x + 20 * scale, y - 2 * scale, x + 30 * scale, y - 12 * scale, INK, 3 * scale))
@@ -762,7 +765,7 @@ def draw_table(commands, table, y, accent):
     for row_index, row in enumerate(rows):
         row_y = y - 22 - row_index * 24
         if row_index % 2 == 0:
-            commands.append(rect(x0, row_y - 24, total_width, 24, (0.96, 0.96, 0.95)))
+            commands.append(rect(x0, row_y - 24, total_width, 24, (0.94, 0.94, 0.94)))
         x = x0
         for col_index in range(len(headers)):
             width = total_width * widths[col_index]
@@ -785,12 +788,12 @@ def draw_table(commands, table, y, accent):
 
 
 def standard_page(page, number):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, PAPER)]
-    accent, pale = ACCENTS[page["accent"]]
-    commands.append(rect(0, PAGE_H - 8, PAGE_W, 8, accent))
+    commands = [rect(0, 0, PAGE_W, PAGE_H, WHITE)]
+    accent, pale = ACCENTS["mono"]
+    commands.append(rect(0, PAGE_H - 8, PAGE_W, 8, INK))
     y = 532
     if page["kicker"]:
-        draw_text(commands, 28, y, page["kicker"].upper(), 7.5, "F2", accent)
+        draw_text(commands, 28, y, page["kicker"].upper(), 7.5, "F2", INK)
         y -= 28
     title_size = 22 if len(page["title"]) < 34 else 19
     title_rows = wrap_text(page["title"], title_size, 304, True)
@@ -800,13 +803,13 @@ def standard_page(page, number):
     y -= 8
     content_bottom = 44
     if page["note"]:
-        content_bottom = draw_note(commands, page["note"], page["accent"])
+        content_bottom = draw_note(commands, page["note"], "mono")
     for block in page["body"]:
         bullet = block.startswith("- ")
-        y = draw_wrapped(commands, 28, y, block, 9.5, 304, 13, "F1", INK, bullet, accent)
+        y = draw_wrapped(commands, 28, y, block, 9.5, 304, 13, "F1", INK, bullet, INK)
         y -= 4
     if page["table"]:
-        y = draw_table(commands, page["table"], y, accent)
+        y = draw_table(commands, page["table"], y, INK)
     for field in page["fields"]:
         if y < content_bottom + 34:
             raise ValueError(f"Layout overflow on page {number}: {page['title']}")
@@ -821,66 +824,74 @@ def standard_page(page, number):
     if y < content_bottom:
         raise ValueError(f"Layout overflow on page {number}: {page['title']}")
     if page["mascot"]:
-        draw_mascot(commands, 306, 510, 0.55)
+        draw_mascot(commands, 306, 510, 0.55, mono=True)
     commands.append(line(28, 32, 332, 32, LIGHT_GREY, 0.6))
     draw_text(commands, 28, 20, "ZACK! WEG DAMIT!", 7, "F2", INK)
     draw_text(commands, 292, 20, f"{number:03d} / {TOTAL_PAGES}", 7, "F1", GREY)
     return "".join(commands)
 
 
-def cover_page(page, number):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, PINK)]
+def cover_page(page, number, mono=False):
+    background = WHITE if mono else PINK
+    secondary = INK if mono else WHITE
+    highlight = LIGHT_GREY if mono else YELLOW
+    commands = [rect(0, 0, PAGE_W, PAGE_H, background)]
     commands.append(rect(0, 0, PAGE_W, 18, INK))
     draw_text(commands, 28, 532, "DER ABO- & VERTRAGS-KILLER", 9, "F2", INK)
     for index, row in enumerate(["ZACK!", "WEG", "DAMIT!"]):
-        draw_text(commands, 28, 460 - index * 48, row, 43, "F2", INK)
-    draw_text(commands, 28, 300, "Weniger Abbuchen. Mehr Leben.", 14, "F2", WHITE)
+        color = secondary if index == 1 else INK
+        draw_text(commands, 28, 460 - index * 48, row, 43, "F2", color)
+    commands.append(rect(24, 286, 312, 34, highlight))
+    draw_text(commands, 28, 298, "Weniger Abbuchen. Mehr Leben.", 14, "F2", INK)
     body_rows = wrap_text(page["body"][1], 10, 280)
-    y = 272
+    y = 262
     for row in body_rows:
         draw_text(commands, 28, y, row, 10, "F1", INK)
         y -= 14
-    draw_mascot(commands, 268, 100, 1.55)
+    commands.append(rect(28, 214, 142, 28, highlight))
+    draw_text(commands, 38, 224, "DEIN ABO-CHECK", 9, "F2", INK)
+    draw_mascot(commands, 268, 100, 1.55, mono=mono)
     y = 150
     for field in page["fields"]:
         draw_text(commands, 28, y, field, 8, "F2", INK)
         commands.append(line(28, y - 12, 190, y - 12, INK, 0.8))
         y -= 34
-    draw_text(commands, 28, 34, "120 SEITEN | 5 × 8 INCH | DEIN ANTI-ABO-OS", 7.5, "F2", INK)
+    footer = "120 SEITEN | 5 × 8 INCH | SCHWARZ-WEISS" if mono else "120 SEITEN | 5 × 8 INCH | DEIN ABO-CHECK"
+    draw_text(commands, 28, 34, footer, 7.5, "F2", INK)
     draw_text(commands, 292, 34, f"{number:03d}", 7, "F1", INK)
     return "".join(commands)
 
 
 def section_page(page, number):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, INK)]
-    accent, pale = ACCENTS[page["accent"]]
-    commands.append(rect(0, 0, 12, PAGE_H, accent))
-    draw_text(commands, 32, 524, page["kicker"], 9, "F2", accent)
+    commands = [rect(0, 0, PAGE_W, PAGE_H, WHITE)]
+    commands.append(rect(0, 0, 12, PAGE_H, INK))
+    draw_text(commands, 32, 524, page["kicker"], 9, "F2", INK)
     title_size = 28 if len(page["title"]) < 28 else 23
     y = 456
     for row in wrap_text(page["title"], title_size, 290, True):
-        draw_text(commands, 32, y, row, title_size, "F2", WHITE)
+        draw_text(commands, 32, y, row, title_size, "F2", INK)
         y -= title_size + 6
     y -= 20
     for block in page["body"]:
-        y = draw_wrapped(commands, 32, y, block, 11, 286, 16, "F1", WHITE)
+        y = draw_wrapped(commands, 32, y, block, 11, 286, 16, "F1", INK)
         y -= 8
     if page["note"]:
         note_rows = wrap_text(page["note"], 10, 270)
         box_y = 106
-        commands.append(rect(32, box_y, 286, len(note_rows) * 14 + 20, accent))
+        commands.append(rect(32, box_y, 286, len(note_rows) * 14 + 20, INK))
         ny = box_y + len(note_rows) * 14 + 8
         for row in note_rows:
-            draw_text(commands, 46, ny, row, 10, "F2", INK)
+            draw_text(commands, 46, ny, row, 10, "F2", WHITE)
             ny -= 14
-    draw_mascot(commands, 278, 62, 0.85)
-    draw_text(commands, 32, 34, "ZACK! WEG DAMIT!", 8, "F2", accent)
-    draw_text(commands, 292, 34, f"{number:03d} / {TOTAL_PAGES}", 8, "F1", WHITE)
+    draw_mascot(commands, 278, 62, 0.85, mono=True)
+    draw_text(commands, 32, 34, "ZACK! WEG DAMIT!", 8, "F2", INK)
+    draw_text(commands, 292, 34, f"{number:03d} / {TOTAL_PAGES}", 8, "F1", GREY)
     return "".join(commands)
 
 
 def final_page(page, number):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, TURQUOISE)]
+    commands = [rect(0, 0, PAGE_W, PAGE_H, WHITE)]
+    commands.append(rect(0, PAGE_H - 8, PAGE_W, 8, INK))
     draw_text(commands, 28, 532, "ZACK! WEG DAMIT!", 9, "F2", INK)
     y = 466
     for row in wrap_text(page["title"], 28, 300, True):
@@ -890,18 +901,21 @@ def final_page(page, number):
     for block in page["body"]:
         y = draw_wrapped(commands, 28, y, block, 11, 296, 16, "F1", INK)
         y -= 8
-    draw_mascot(commands, 266, 190, 1.25)
+    draw_mascot(commands, 266, 190, 1.25, mono=True)
     for field in page["fields"]:
         draw_text(commands, 28, y, field, 9, "F2", INK)
         commands.append(line(28, y - 12, 220, y - 12, INK, 0.8))
         y -= 36
     note_rows = wrap_text(page["note"], 9, 280)
-    ny = 88
+    box_height = len(note_rows) * 12 + 16
+    box_y = 48
+    commands.append(rect(28, box_y, 304, box_height, INK))
+    ny = box_y + box_height - 16
     for row in note_rows:
-        draw_text(commands, 28, ny, row, 9, "F2", INK)
+        draw_text(commands, 40, ny, row, 9, "F2", WHITE)
         ny -= 12
-    draw_text(commands, 28, 34, "120 SEITEN | DEIN ANTI-ABO-OS", 7.5, "F2", INK)
-    draw_text(commands, 292, 34, f"{number:03d}", 7, "F1", INK)
+    draw_text(commands, 28, 30, "120 SEITEN | DEIN ABO-CHECK", 7.5, "F2", INK)
+    draw_text(commands, 292, 30, f"{number:03d}", 7, "F1", GREY)
     return "".join(commands)
 
 
@@ -915,14 +929,34 @@ def page_stream(page, number):
     return standard_page(page, number)
 
 
-def build_pdf():
-    objects = [None] * (6 + TOTAL_PAGES * 2)
+def back_cover_page(number=2):
+    commands = [rect(0, 0, PAGE_W, PAGE_H, TURQUOISE)]
+    commands.append(rect(0, 0, PAGE_W, 18, INK))
+    draw_text(commands, 28, 532, "ZACK! WEG DAMIT!", 9, "F2", INK)
+    draw_text(commands, 28, 460, "DEIN GELD.", 36, "F2", INK)
+    draw_text(commands, 28, 416, "DEINE REGELN.", 36, "F2", INK)
+    body = "120 Seiten mit Abo-Check, Fristenkalender, Kündigungsvorlagen und 30-Tage-Plan."
+    y = 350
+    for row in wrap_text(body, 11, 290):
+        draw_text(commands, 28, y, row, 11, "F1", INK)
+        y -= 16
+    commands.append(rect(28, 254, 230, 30, YELLOW))
+    draw_text(commands, 38, 264, "SCHWARZ-WEISS INNENLEBEN", 9, "F2", INK)
+    draw_mascot(commands, 268, 100, 1.55)
+    draw_text(commands, 28, 34, "120 SEITEN | 5 × 8 INCH", 7.5, "F2", INK)
+    draw_text(commands, 292, 34, f"{number:03d}", 7, "F1", INK)
+    return "".join(commands)
+
+
+def build_pdf(streams):
+    count = len(streams)
+    objects = [None] * (6 + count * 2)
     kids = []
-    for index in range(TOTAL_PAGES):
+    for index, stream_text in enumerate(streams):
         page_obj = 6 + index * 2
         content_obj = page_obj + 1
         kids.append(f"{page_obj} 0 R")
-        stream = page_stream(PAGES[index], index + 1).encode("ascii")
+        stream = stream_text.encode("ascii")
         objects[page_obj] = (
             f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {PAGE_W} {PAGE_H}] "
             f"/Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> "
@@ -930,7 +964,7 @@ def build_pdf():
         ).encode("ascii")
         objects[content_obj] = b"<< /Length " + str(len(stream)).encode("ascii") + b" >>\nstream\n" + stream + b"endstream"
     objects[1] = b"<< /Type /Catalog /Pages 2 0 R >>"
-    objects[2] = f"<< /Type /Pages /Kids [{' '.join(kids)}] /Count {TOTAL_PAGES} >>".encode("ascii")
+    objects[2] = f"<< /Type /Pages /Kids [{' '.join(kids)}] /Count {count} >>".encode("ascii")
     objects[3] = b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>"
     objects[4] = b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>"
     objects[5] = b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>"
@@ -950,6 +984,17 @@ def build_pdf():
         f"trailer\n<< /Size {len(objects)} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode("ascii")
     )
     return bytes(output)
+
+
+def interior_streams():
+    streams = [cover_page(PAGES[0], 1, mono=True)]
+    for index in range(1, TOTAL_PAGES):
+        streams.append(page_stream(PAGES[index], index + 1))
+    return streams
+
+
+def cover_streams():
+    return [cover_page(PAGES[0], 1), back_cover_page(2)]
 
 
 def field_markdown(field):
@@ -987,10 +1032,12 @@ def build_markdown():
 
 def main():
     (ROOT / "manuscript.md").write_text(build_markdown(), encoding="utf-8")
-    (ROOT / "ZACK_WEG_DAMIT.pdf").write_bytes(build_pdf())
-    print(f"Created {TOTAL_PAGES} pages")
+    (ROOT / "ZACK_WEG_DAMIT.pdf").write_bytes(build_pdf(interior_streams()))
+    (ROOT / "ZACK_WEG_DAMIT_COVER.pdf").write_bytes(build_pdf(cover_streams()))
+    print(f"Created {TOTAL_PAGES} interior pages and 2 cover pages")
     print(f"Markdown: {ROOT / 'manuscript.md'}")
-    print(f"PDF: {ROOT / 'ZACK_WEG_DAMIT.pdf'}")
+    print(f"Interior PDF: {ROOT / 'ZACK_WEG_DAMIT.pdf'}")
+    print(f"Cover PDF: {ROOT / 'ZACK_WEG_DAMIT_COVER.pdf'}")
 
 
 if __name__ == "__main__":

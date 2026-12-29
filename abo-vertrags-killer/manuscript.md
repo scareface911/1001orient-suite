@@ -8,7 +8,7 @@ Vollständiges Manuskript für 120 Seiten im Taschenbuchformat 5 × 8 inch (127 
 
 Weniger Abbuchen. Mehr Leben.
 
-Dein pocketgroßes Werkbuch für Abos, Verträge und Tarifwechsel.
+Für alle, die ihr Geld lieber selbst bestimmen.
 
 **Name:**
 
@@ -30,7 +30,7 @@ Kontakt: [E-Mail oder Website]
 
 Version 1.0 | 120 Seiten | Format 127 × 178 mm
 
-Dieses Werkbuch gibt allgemeine Orientierung und ersetzt keine Rechts-, Steuer- oder Finanzberatung. Kündigungsfristen, Tarife und Anbieterbedingungen können sich ändern. Prüfe die aktuellen Informationen deines Vertrags.
+Dieses Buch gibt allgemeine Orientierung und ersetzt keine Rechts-, Steuer- oder Finanzberatung. Kündigungsfristen, Tarife und Anbieterbedingungen können sich ändern. Prüfe die aktuellen Informationen deines Vertrags.
 
 ## Seite 3: So funktioniert's
 
@@ -42,29 +42,27 @@ Dieses Werkbuch gibt allgemeine Orientierung und ersetzt keine Rechts-, Steuer- 
 
 - Wähle ein Monatsziel, zum Beispiel 30 Euro gespart.
 
-- Arbeite die Seiten der Reihe nach oder springe direkt zum Quick Win.
+- Arbeite die Seiten der Reihe nach oder springe direkt zum ersten Move.
 
 > Kein Perfektionsdruck. Ein ehrlicher Eintrag schlägt zehn schöne, aber falsche.
 
-## Seite 4: Dein Deal mit dir
+## Seite 4: Welcher Abo-Typ bist du?
 
-**VOR DEM ERSTEN ZACK**
+**REALITY-CHECK**
 
-Ich schaue meine wiederkehrenden Zahlungen an.
+1. Free Trial gesehen: sofort starten, vergleichen oder ignorieren?
 
-Ich kündige ohne Drama und bewahre Nachweise auf.
+2. Dein Kontoauszug: aufgeräumt oder Abo-Dschungel?
 
-Ich gebe gespartes Geld sofort einem echten Ziel zu.
+3. Neues Abo? Nur mit Plan oder spontan?
 
-**Mein Ziel:**
+4. Kündigen: sofort erledigt oder auf später verschoben?
 
-____________________
-
-**Unterschrift:**
+**Dein Abo-Typ:**
 
 ____________________
 
-**Datum:**
+**Dein nächster Move:**
 
 ____________________
 
@@ -76,7 +74,7 @@ Ziel dieser Seite: Du erkennst, was tatsächlich monatlich abbucht.
 
 Gehe die Kategorien ruhig durch. Auch kleine Beträge zählen.
 
-> Dein Abo-OS beginnt mit Sicht, nicht mit Scham.
+> Dein Abo-Check beginnt mit Sicht, nicht mit Scham.
 
 ## Seite 6: Dein Abo-Radar
 
@@ -86,35 +84,35 @@ Gehe die Kategorien ruhig durch. Auch kleine Beträge zählen.
 
 [ ] Musik und Podcasts
 
-[ ] Apps und Software
+[ ] Gaming und In-Game-Käufe
 
-[ ] Fitness und Wellness
+[ ] Apps, Cloud und Software
+
+[ ] Social Media und News
+
+[ ] Fitness, Dating und Lifestyle
+
+[ ] Shopping und Lieferdienste
 
 [ ] Handy und Internet
 
-[ ] Cloud und Speicher
-
-[ ] Nachrichten und Magazine
-
-[ ] Games und In-Game-Käufe
-
 [ ] Strom, Gas und Versicherungen
 
-[ ] Clubs, Mitgliedschaften und Sonstiges
+[ ] Clubs und Sonstiges
 
 > Was nicht in der Liste steht, kommt auf die nächste Tracker-Seite.
 
-## Seite 7: Die True-Cost-Regel
+## Seite 7: Was kostet dich das wirklich?
 
-**RECHNE WIE EIN PRODUCT MANAGER**
+**DEIN GELD-CHECK**
 
-Monatlicher True Cost = Monatsbetrag + Jahresbetrag ÷ 12 + wiederkehrende Extras.
+Wirklicher Monatspreis = Monatsbetrag + Jahresbetrag ÷ 12 + Extras.
 
 Beispiel: 8 Euro im Monat plus 96 Euro im Jahr ergeben 16 Euro monatlich.
 
 Notiere den Betrag so, wie er wirklich von deinem Konto abgeht.
 
-**Mein True Cost:**
+**Mein wirklicher Preis:**
 
 ____________________
 
@@ -249,13 +247,13 @@ ____________________
 
 ____________________
 
-## Seite 16: Dein erster Quick Win
+## Seite 16: Dein erster Move
 
-**EINE ERLEICHTE KÜNDIGUNG**
+**ERSTER SIEG**
 
 Wähle einen Vertrag, den du sofort kündigen kannst.
 
-Kleiner Sieg, klare Wirkung: Du beendest den ersten Zack-Moment.
+Ein einfacher Vertrag raus, sofort mehr Kontrolle.
 
 **Anbieter:**
 
@@ -273,7 +271,7 @@ ____________________
 
 ____________________
 
-> Quick Win zuerst. Der Rest wird leichter.
+> Erster Sieg zuerst. Der Rest wird leichter.
 
 ## Seite 17: 02 / FRISTEN IM GRIFF
 
@@ -389,7 +387,7 @@ Trage pro Monat die Verträge ein, die hier enden oder verlängert werden.
 
 - Der Zugang bei der Firma zählt, nicht nur das Absendedatum.
 
-- Automatisch verlängernde Verträge brauchen einen festen Reminder.
+- Automatisch verlängernde Verträge brauchen eine feste Erinnerung.
 
 > Im Zweifel früher kündigen und den Eingangsnachweis behalten.
 
@@ -413,7 +411,7 @@ ____________________
 
 ____________________
 
-## Seite 26: Reminder-System
+## Seite 26: Erinnerungssystem
 
 **DREI ERINNERUNGEN**
 
@@ -457,7 +455,7 @@ ____________________
 
 **PLAN B**
 
-- Vertrag bis zum regulären Ende nutzen und nächsten Reminder setzen.
+- Vertrag bis zum regulären Ende nutzen und nächste Erinnerung setzen.
 
 - Anbieter um eine Kulanz oder ein Sonderkündigungsrecht bitten.
 
@@ -473,13 +471,13 @@ ____________________
 
 ____________________
 
-**Nächster Reminder:**
+**Nächste Erinnerung:**
 
 ____________________
 
 ## Seite 29: 03 / KÜNDIGEN OHNE DRAMA
 
-**DEIN KÜNDIGUNGS-SOP**
+**DEIN KÜNDIGUNGS-PLAN**
 
 Ziel: Klar, kurz, nachweisbar.
 
@@ -611,9 +609,9 @@ Hallo, ich möchte meinen Vertrag [Produkt] mit der Kundennummer [Nummer] zum [D
 
 Bitte senden Sie mir die Bestätigung und das Enddatum im Chat oder per E-Mail.
 
-Falls eine Retention nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.
+Falls ein Binding-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.
 
-## Seite 38: Retention-Angebot?
+## Seite 38: Binding-Angebot?
 
 **DEIN FILTER**
 
@@ -730,7 +728,7 @@ Status: vorbereitet, versendet, bestätigt, beendet oder offen.
 
 ## Seite 45: 04 / SPAREN OHNE SPARMODUS
 
-**DEIN GELD-OS**
+**DEIN GELD-DEAL**
 
 Sparen soll sich nicht wie Verzicht anfühlen, sondern wie Kontrolle.
 
@@ -738,13 +736,13 @@ Lege ein konkretes Ziel fest und überweise den Effekt sofort.
 
 > Der beste Spartipp ist einer, den du beibehaltst.
 
-## Seite 46: Dein Spartarget
+## Seite 46: Dein Sparziel
 
 **MONATSZIEL**
 
 Wähle einen Betrag, der zu deinem Leben passt.
 
-Formel: bisherige True Costs minus neue True Costs = monatlicher Effekt.
+Formel: bisherige Abo-Kosten minus neue Abo-Kosten = monatlicher Effekt.
 
 **Monatsziel:**
 
@@ -782,7 +780,7 @@ ____________________
 
 **WERT STATT PREIS**
 
-Kosten pro Nutzung = True Cost ÷ tatsächliche Nutzungen im Zeitraum.
+Kosten pro Nutzung = wirklicher Preis ÷ tatsächliche Nutzungen im Zeitraum.
 
 Beispiel: 12 Euro und zwei Nutzungen bedeuten sechs Euro pro Nutzung.
 
@@ -795,7 +793,7 @@ Beispiel: 12 Euro und zwei Nutzungen bedeuten sechs Euro pro Nutzung.
 
 ## Seite 49: Teilen ohne Ärger
 
-**FAMILY & TEAM PLANS**
+**FAMILY PLAN CHECK**
 
 - Ist Mehrnutzerfreigabe ausdrücklich erlaubt?
 
@@ -853,11 +851,11 @@ ____________________
 
 ____________________
 
-**Reminder:**
+**Erinnerung:**
 
 ____________________
 
-## Seite 52: Downgrade statt Delete
+## Seite 52: Günstiger statt raus
 
 **KLEINER TARIF**
 
@@ -985,7 +983,7 @@ ____________________
 
 ____________________
 
-## Seite 59: No-Spend-Weekend
+## Seite 59: Kauf-Stopp-Wochenende
 
 **WOCHENEND-CHALLENGE**
 
@@ -1003,7 +1001,7 @@ ____________________
 
 ____________________
 
-## Seite 60: Spar-Erfolg
+## Seite 60: Sparerfolg
 
 **SOFORT ÜBERWEISEN**
 
@@ -1025,13 +1023,13 @@ ____________________
 
 > Beobachteter Effekt motiviert den nächsten Zack.
 
-## Seite 61: 05 / TARIFE WECHSELN
+## Seite 61: 05 / TARIFE & MITGLIEDSCHAFTEN
 
 **STROM, GAS, HANDY & MEHR**
 
 Wechsel nicht nur nach Werbung, sondern nach Verbrauch und Gesamtkosten.
 
-Nutze diese Seiten als dein Tarif-Wechsel-Playbook.
+Nutze diese Seiten als dein Tarif-Wechsel-Plan.
 
 ## Seite 62: Dein Verbrauch notieren
 
@@ -1111,7 +1109,7 @@ ____________________
 
 ____________________
 
-## Seite 67: Handyvertrag entwirren
+## Seite 67: Handy-Abo entwirren
 
 **DATEN, GESCHWINDIGKEIT & GERÄT**
 
@@ -1250,7 +1248,7 @@ ____________________
 
 ____________________
 
-## Seite 75: Mitgliedschaften & Clubs
+## Seite 75: Gaming, Clubs & Mitgliedschaften
 
 **WEITERE LAUFENDE ZAHLUNGEN**
 
@@ -1264,7 +1262,7 @@ Erfasse auch Zahlungen, die nicht klassisch als Abo gelten.
 |  |  |  |  |
 |  |  |  |  |
 
-## Seite 76: Sonstige wiederkehrende Zahlungen
+## Seite 76: Domains, Parking & Co.
 
 **DER LANGE SCHWANZ**
 
@@ -1278,11 +1276,11 @@ Prüfe Speicher, Software, Domains, Parkgebühren und Mitgliedsbeiträge.
 |  |  |  |  |
 |  |  |  |  |
 
-## Seite 77: 06 / 30-TAGE-KILLER-PLAN
+## Seite 77: 06 / 30 TAGE WENIGER ABO-STRESS
 
-**DEIN SPRINT**
+**DEIN 30-TAGE-DEAL**
 
-Woche 1: Sicht schaffen und Quick Win.
+Woche 1: Sicht schaffen und ersten Move machen.
 
 Woche 2: Kündigen, dokumentieren und sparen.
 
@@ -1292,11 +1290,11 @@ Woche 4: Kontrollieren und System etablieren.
 
 > Pro Tag reichen 15 bis 30 Minuten.
 
-## Seite 78: Tag 1: Setup & Ziel
+## Seite 78: Tag 1: Start & Ziel
 
-**30-TAGE-SPRINT / TAG 01**
+**30-TAGE-CHECK / TAG 01**
 
-Nimm dir das Werkbuch, wähle dein Spartarget und lege deinen Stift bereit.
+Nimm dir das Buch, wähle dein Sparziel und lege deinen Stift bereit.
 
 **Mein Ziel:**
 
@@ -1308,7 +1306,7 @@ ____________________
 
 ## Seite 79: Tag 2: Kontoauszug-Safari
 
-**30-TAGE-SPRINT / TAG 02**
+**30-TAGE-CHECK / TAG 02**
 
 Gehe die letzten drei Kontoauszüge durch und markiere wiederkehrende Zahlungen.
 
@@ -1322,7 +1320,7 @@ ____________________
 
 ## Seite 80: Tag 3: Abo-Inventur Teil 1
 
-**30-TAGE-SPRINT / TAG 03**
+**30-TAGE-CHECK / TAG 03**
 
 Trage die ersten neun Verträge mit Betrag, Intervall und Frist ein.
 
@@ -1336,7 +1334,7 @@ ____________________
 
 ## Seite 81: Tag 4: Abo-Inventur Teil 2
 
-**30-TAGE-SPRINT / TAG 04**
+**30-TAGE-CHECK / TAG 04**
 
 Ergänze die restlichen Verträge und prüfe doppelte oder kleine Beträge.
 
@@ -1348,9 +1346,9 @@ ____________________
 
 ____________________
 
-## Seite 82: Tag 5: Fristen und Reminder
+## Seite 82: Tag 5: Fristen und Erinnerungen
 
-**30-TAGE-SPRINT / TAG 05**
+**30-TAGE-CHECK / TAG 05**
 
 Trage alle Kündigungsfristen in deinen Kalender und setze erste Erinnerungen.
 
@@ -1362,9 +1360,9 @@ ____________________
 
 ____________________
 
-## Seite 83: Tag 6: Quick Win
+## Seite 83: Tag 6: Erster Move
 
-**30-TAGE-SPRINT / TAG 06**
+**30-TAGE-CHECK / TAG 06**
 
 Kündige einen einfachen Vertrag und speichere den Versandnachweis.
 
@@ -1376,9 +1374,9 @@ ____________________
 
 ____________________
 
-## Seite 84: Tag 7: Wochen-Review
+## Seite 84: Tag 7: Wochen-Check
 
-**30-TAGE-SPRINT / TAG 07**
+**30-TAGE-CHECK / TAG 07**
 
 Prüfe offene Punkte, überweise gespartes Geld und plane die nächste Aktion.
 
@@ -1392,7 +1390,7 @@ ____________________
 
 ## Seite 85: Tag 8: Vorlagen fertigmachen
 
-**30-TAGE-SPRINT / TAG 08**
+**30-TAGE-CHECK / TAG 08**
 
 Passe E-Mail oder Briefvorlage an und sammle Kontaktdaten.
 
@@ -1406,7 +1404,7 @@ ____________________
 
 ## Seite 86: Tag 9: Kündigungen Teil 1
 
-**30-TAGE-SPRINT / TAG 09**
+**30-TAGE-CHECK / TAG 09**
 
 Versende die nächsten zwei Kündigungen und sichere die Bestätigungen.
 
@@ -1420,7 +1418,7 @@ ____________________
 
 ## Seite 87: Tag 10: Kündigungen Teil 2
 
-**30-TAGE-SPRINT / TAG 10**
+**30-TAGE-CHECK / TAG 10**
 
 Schließe die restlichen geplanten Kündigungen ab.
 
@@ -1432,9 +1430,9 @@ ____________________
 
 ____________________
 
-## Seite 88: Tag 11: Retention abgehandelt
+## Seite 88: Tag 11: Binding-Angebot checken
 
-**30-TAGE-SPRINT / TAG 11**
+**30-TAGE-CHECK / TAG 11**
 
 Entscheide sachlich über Angebote und dokumentiere deinen Beschluss.
 
@@ -1448,7 +1446,7 @@ ____________________
 
 ## Seite 89: Tag 12: Nachweise & Zugang
 
-**30-TAGE-SPRINT / TAG 12**
+**30-TAGE-CHECK / TAG 12**
 
 Sichere Bestätigungen, Datenexporte und wichtige Zugänge.
 
@@ -1460,9 +1458,9 @@ ____________________
 
 ____________________
 
-## Seite 90: Tag 13: Spar-Transfer
+## Seite 90: Tag 13: Spar-Überweisung
 
-**30-TAGE-SPRINT / TAG 13**
+**30-TAGE-CHECK / TAG 13**
 
 Überweise die gesparten Beträge auf dein Sparkonto.
 
@@ -1474,9 +1472,9 @@ ____________________
 
 ____________________
 
-## Seite 91: Tag 14: Sprint-Review
+## Seite 91: Tag 14: Halbzeit-Check
 
-**30-TAGE-SPRINT / TAG 14**
+**30-TAGE-CHECK / TAG 14**
 
 Vergleiche Ist-Zustand und Ziel. Wähle die drei wichtigsten Restpunkte.
 
@@ -1490,7 +1488,7 @@ ____________________
 
 ## Seite 92: Tag 15: Stromtarif-Check
 
-**30-TAGE-SPRINT / TAG 15**
+**30-TAGE-CHECK / TAG 15**
 
 Vergleiche Grundpreis, Arbeitspreis und Laufzeit mit deinem Verbrauch.
 
@@ -1504,7 +1502,7 @@ ____________________
 
 ## Seite 93: Tag 16: Handy-Check
 
-**30-TAGE-SPRINT / TAG 16**
+**30-TAGE-CHECK / TAG 16**
 
 Prüfe Datenvolumen, Drosselung, Gerät und Kündigungsfrist.
 
@@ -1518,7 +1516,7 @@ ____________________
 
 ## Seite 94: Tag 17: Internet & TV
 
-**30-TAGE-SPRINT / TAG 17**
+**30-TAGE-CHECK / TAG 17**
 
 Vergleiche Geschwindigkeit, Pakete, Installation und Umzugskonditionen.
 
@@ -1532,7 +1530,7 @@ ____________________
 
 ## Seite 95: Tag 18: Versicherungen & Clubs
 
-**30-TAGE-SPRINT / TAG 18**
+**30-TAGE-CHECK / TAG 18**
 
 Prüfe doppelte Deckungen, Lücken und nicht klassische Mitgliedschaften.
 
@@ -1546,9 +1544,9 @@ ____________________
 
 ## Seite 96: Tag 19: Verbleibendes optimieren
 
-**30-TAGE-SPRINT / TAG 19**
+**30-TAGE-CHECK / TAG 19**
 
-Downgrade, pausiere oder kündige die verbleibenden weniger genutzten Angebote.
+Wechsle zu einem günstigeren Tarif, pausiere oder kündige die weniger genutzten Angebote.
 
 **Optimierte Verträge:**
 
@@ -1560,7 +1558,7 @@ ____________________
 
 ## Seite 97: Tag 20: Jahresverträge
 
-**30-TAGE-SPRINT / TAG 20**
+**30-TAGE-CHECK / TAG 20**
 
 Prüfe Verlängerungstermine und entscheide vor der automatischen Verlängerung.
 
@@ -1572,9 +1570,9 @@ ____________________
 
 ____________________
 
-## Seite 98: Tag 21: Reminder-System
+## Seite 98: Tag 21: Erinnerungssystem
 
-**30-TAGE-SPRINT / TAG 21**
+**30-TAGE-CHECK / TAG 21**
 
 Richte für alle verbleibenden Verträge drei Erinnerungen ein.
 
@@ -1588,7 +1586,7 @@ ____________________
 
 ## Seite 99: Tag 22: Wechsel oder verhandeln
 
-**30-TAGE-SPRINT / TAG 22**
+**30-TAGE-CHECK / TAG 22**
 
 Starte passende Tarifwechsel oder bitte um bessere Konditionen für Bestandskunden.
 
@@ -1602,7 +1600,7 @@ ____________________
 
 ## Seite 100: Tag 23: Rest kündigen
 
-**30-TAGE-SPRINT / TAG 23**
+**30-TAGE-CHECK / TAG 23**
 
 Beende die letzten beschlossenen Verträge und sichere den Nachweis.
 
@@ -1616,7 +1614,7 @@ ____________________
 
 ## Seite 101: Tag 24: Dokumente ordnen
 
-**30-TAGE-SPRINT / TAG 24**
+**30-TAGE-CHECK / TAG 24**
 
 Lege einen Ordner für Verträge, Kündigungen und Bestätigungen an.
 
@@ -1630,9 +1628,9 @@ ____________________
 
 ## Seite 102: Tag 25: Effekt berechnen
 
-**30-TAGE-SPRINT / TAG 25**
+**30-TAGE-CHECK / TAG 25**
 
-Vergleiche True Costs vorher und nachher und berechne den Jahreseffekt.
+Vergleiche deine Abo-Kosten vorher und nachher und berechne den Jahreseffekt.
 
 **Monatseffekt:**
 
@@ -1642,9 +1640,9 @@ ____________________
 
 ____________________
 
-## Seite 103: Tag 26: Nächste Review setzen
+## Seite 103: Tag 26: Nächsten Check setzen
 
-**30-TAGE-SPRINT / TAG 26**
+**30-TAGE-CHECK / TAG 26**
 
 Lege den nächsten monatlichen Check in deinen Kalender.
 
@@ -1658,7 +1656,7 @@ ____________________
 
 ## Seite 104: Tag 27: Family & Friends
 
-**30-TAGE-SPRINT / TAG 27**
+**30-TAGE-CHECK / TAG 27**
 
 Teile nützliche Vorlagen mit Personen, die denselben Check brauchen.
 
@@ -1670,9 +1668,9 @@ ____________________
 
 ____________________
 
-## Seite 105: Tag 28: No-New-Subs
+## Seite 105: Tag 28: Ein Tag ohne neues Abo
 
-**30-TAGE-SPRINT / TAG 28**
+**30-TAGE-CHECK / TAG 28**
 
 Verzichte an einem Tag auf neue Abos und nutze bestehende Angebote.
 
@@ -1684,9 +1682,9 @@ ____________________
 
 ____________________
 
-## Seite 106: Tag 29: Final Audit
+## Seite 106: Tag 29: Finale Kontrolle
 
-**30-TAGE-SPRINT / TAG 29**
+**30-TAGE-CHECK / TAG 29**
 
 Prüfe Tracker, Kontobewegungen, Bestätigungen und offene Fristen.
 
@@ -1698,9 +1696,9 @@ ____________________
 
 ____________________
 
-## Seite 107: Tag 30: Feier & nächster Level
+## Seite 107: Tag 30: Feier & nächster Check
 
-**30-TAGE-SPRINT / TAG 30**
+**30-TAGE-CHECK / TAG 30**
 
 Feiere den Effekt, überweise das Geld und starte das monatliche System.
 
@@ -1712,9 +1710,9 @@ ____________________
 
 ____________________
 
-## Seite 108: 07 / DEIN SYSTEM FÜR DANACH
+## Seite 108: 07 / DEIN CHECK FÜR DANACH
 
-**MONATLICHES ABO-OS**
+**MONATLICHER ABO-CHECK**
 
 Einmal etabliert, braucht dein System nur noch einen kurzen monatlichen Check.
 
@@ -1722,7 +1720,7 @@ Neue Verträge kommen sofort in denselben Tracker.
 
 > Kontrolle ist leichter als Dauerdisziplin.
 
-## Seite 109: Master-Abo-Liste
+## Seite 109: Deine Abo-Liste
 
 **DEIN ZENTRALER TRACKER**
 
@@ -1745,11 +1743,11 @@ Nutze diese Liste für den monatlichen Check.
 
 Trage die Summen aus deiner Abo-Jahresrechnung ein.
 
-**True Costs vorher monatlich:**
+**Abo-Kosten vorher monatlich:**
 
 ____________________
 
-**True Costs nachher monatlich:**
+**Abo-Kosten nachher monatlich:**
 
 ____________________
 
@@ -1845,7 +1843,7 @@ ____________________
 
 **KEIN TERMIN VERPASSEN**
 
-Nutze diese Seite für zusätzliche Fristen und Reminder.
+Nutze diese Seite für zusätzliche Fristen und Erinnerungen.
 
 ____________________
 
@@ -1885,7 +1883,7 @@ ____________________
 
 ____________________
 
-## Seite 116: Monthly-Abo-Budget
+## Seite 116: Monatsbudget für Abos
 
 **DEIN RAHMEN**
 
@@ -1895,7 +1893,7 @@ Lege fest, wie viel du bewusst für digitale und vertragliche Leistungen ausgebe
 
 ____________________
 
-**Aktuelle True Costs:**
+**Aktuelle Abo-Kosten:**
 
 ____________________
 
@@ -1913,11 +1911,11 @@ ____________________
 
 - Neue Abbuchungen kontrollieren.
 
-- Fristen und Reminder prüfen.
+- Fristen und Erinnerungen prüfen.
 
 - Offene Bestätigungen sammeln.
 
-- Spartarget und Sparkonto kontrollieren.
+- Sparziel und Sparkonto kontrollieren.
 
 **Datum:**
 
@@ -1935,7 +1933,7 @@ ____________________
 
 ## Seite 118: 15-Minuten-Monats-Check
 
-**DEIN MINI-SOP**
+**DEIN MINI-CHECK**
 
 [ ] Minute 0–3: Tracker aktualisieren
 
@@ -1945,11 +1943,11 @@ ____________________
 
 [ ] Minute 9–12: Belege und offene Punkte
 
-[ ] Minute 12–15: Spartarget und nächsten Schritt
+[ ] Minute 12–15: Sparziel und nächsten Schritt
 
 ## Seite 119: Mein Manifest
 
-**KEIN RÜCKWEG ZUM AUTOPILOTEN**
+**MEIN GELD. MEINE REGELN.**
 
 Ich lasse nicht zu, dass Verträge unbemerkt mit mir gehen.
 
@@ -1979,7 +1977,7 @@ Dein monatlicher Check startet bei Seite 117.
 
 ____________________
 
-**Mein Spartarget:**
+**Mein Sparziel:**
 
 ____________________
 
