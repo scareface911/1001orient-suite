@@ -2,11 +2,11 @@ ETSY-BUNDLES - UEBERSICHT
 ============================================================
 
 Bundle_1_Planen_und_Produktivitaet.zip
-Groesse: 15.02 MB | 11 Pakete
+Groesse: 31.98 MB | 11 Pakete
 ------------------------------------------------------------
   - BulletJournal.zip (1.54 MB)
   - Daily_Weekly_Planer.zip (1.53 MB)
-  - Monatskalender.zip (1.58 MB)
+  - Monatskalender.zip (18.94 MB)
   - Monatsziele.zip (1.55 MB)
   - ToDo_Listen.zip (1.53 MB)
   - Gewohnheits_Tracker.zip (1.05 MB)
@@ -42,7 +42,7 @@ Groesse: 12.16 MB | 9 Pakete
   - Barrierefreies_Wohnen.zip (2.10 MB)
 
 Bundle_4_Haushalt_Reisen_und_Sicherheit.zip
-Groesse: 16.10 MB | 13 Pakete
+Groesse: 37.99 MB | 13 Pakete
 ------------------------------------------------------------
   - Essens_Rezeptplaner.zip (1.04 MB)
   - Familien_Haushaltsordner.zip (1.05 MB)
@@ -51,7 +51,7 @@ Groesse: 16.10 MB | 13 Pakete
   - Umzugsplaner.zip (1.05 MB)
   - Pflanzen_Haustier_Ordner.zip (1.05 MB)
   - Nachhaltigkeit_Repair_Energie.zip (2.09 MB)
-  - Reiseplaner.zip (1.89 MB)
+  - Reiseplaner.zip (24.31 MB)
   - Geschenk_Anlassplaner.zip (1.04 MB)
   - Notfall_Sicherheitsordner.zip (1.06 MB)
   - Digitale_Sicherheit_KI.zip (1.56 MB)
