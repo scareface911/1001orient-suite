@@ -1,3 +1,4 @@
+import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -12,8 +13,6 @@ PINK = (1.0, 0.20, 0.55)
 TURQUOISE = (0.05, 0.78, 0.76)
 YELLOW = (1.0, 0.84, 0.25)
 DARK_PINK = (0.22, 0.02, 0.12)
-DARK_TURQUOISE = (0.02, 0.16, 0.16)
-PURPLE = (0.28, 0.03, 0.38)
 PALE_PINK = (1.0, 0.90, 0.95)
 PALE_TURQUOISE = (0.88, 0.98, 0.98)
 PALE_YELLOW = (1.0, 0.97, 0.82)
@@ -714,15 +713,12 @@ def draw_wrapped(commands, x, y, value, size, max_width, leading, font="F1", col
     return y
 
 
-def draw_mascot(commands, x, y, scale=1.0, mono=False, glow=False):
+def draw_mascot(commands, x, y, scale=1.0):
     r = 22 * scale
-    card_color = LIGHT_GREY if mono else (PINK if glow else TURQUOISE)
+    card_color = LIGHT_GREY
     polygon([(x - 16 * scale, y + 15 * scale), (x - 20 * scale, y + 34 * scale), (x - 5 * scale, y + 21 * scale)], INK)
     polygon([(x + 16 * scale, y + 15 * scale), (x + 20 * scale, y + 34 * scale), (x + 5 * scale, y + 21 * scale)], INK)
     commands.append(circle(x, y, r, INK))
-    if glow:
-        commands.append(circle(x - 8 * scale, y + 6 * scale, 9 * scale, YELLOW))
-        commands.append(circle(x + 8 * scale, y + 6 * scale, 9 * scale, YELLOW))
     commands.append(circle(x - 8 * scale, y + 6 * scale, 5 * scale, WHITE))
     commands.append(circle(x + 8 * scale, y + 6 * scale, 5 * scale, WHITE))
     commands.append(circle(x - 7 * scale, y + 6 * scale, 2 * scale, INK))
@@ -830,45 +826,81 @@ def standard_page(page, number):
     if y < content_bottom:
         raise ValueError(f"Layout overflow on page {number}: {page['title']}")
     if page["mascot"]:
-        draw_mascot(commands, 306, 510, 0.55, mono=True)
+        draw_mascot(commands, 306, 510, 0.55)
     commands.append(line(28, 32, 332, 32, LIGHT_GREY, 0.6))
     draw_text(commands, 28, 20, "ZACK! WEG DAMIT!", 7, "F2", INK)
     draw_text(commands, 292, 20, f"{number:03d} / {TOTAL_PAGES}", 7, "F1", GREY)
     return "".join(commands)
 
 
-def magical_cover_page(page):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, INK)]
-    commands.append(circle(250, 130, 135, PURPLE))
-    commands.append(circle(250, 130, 108, DARK_PINK))
-    commands.append(circle(250, 130, 82, DARK_TURQUOISE))
-    commands.append(circle(250, 130, 58, TURQUOISE))
-    for x, y, color in [(42, 480, YELLOW), (318, 440, TURQUOISE), (60, 250, PINK), (318, 250, YELLOW), (90, 180, TURQUOISE)]:
-        commands.append(line(x - 6, y, x + 6, y, color, 2))
-        commands.append(line(x, y - 6, x, y + 6, color, 2))
-    draw_text(commands, 28, 532, "DER ABO- & VERTRAGS-KILLER", 9, "F2", TURQUOISE)
-    for index, (row, color) in enumerate([("ZACK!", YELLOW), ("WEG", WHITE), ("DAMIT!", PINK)]):
-        draw_text(commands, 28, 460 - index * 48, row, 43, "F2", color)
-    commands.append(rect(24, 286, 312, 34, YELLOW))
-    draw_text(commands, 28, 298, "Weniger Abbuchen. Mehr Leben.", 14, "F2", INK)
-    body_rows = wrap_text(page["body"][1], 10, 280)
-    y = 262
-    for row in body_rows:
-        draw_text(commands, 28, y, row, 10, "F1", WHITE)
-        y -= 14
-    commands.append(rect(28, 214, 142, 28, PINK))
-    draw_text(commands, 38, 224, "DEIN ABO-CHECK", 9, "F2", INK)
-    draw_mascot(commands, 250, 120, 1.8, glow=True)
-    draw_text(commands, 28, 110, "120", 36, "F2", YELLOW)
-    draw_text(commands, 28, 82, "SEITEN", 14, "F2", WHITE)
-    draw_text(commands, 28, 62, "SCHWARZ-WEISS INNENLEBEN", 7.5, "F2", TURQUOISE)
-    draw_text(commands, 28, 34, "5 × 8 INCH | TASCHENBUCH", 7.5, "F2", TURQUOISE)
+def draw_centered_text(commands, y, value, size, font, color, center=PAGE_W / 2):
+    width = text_width(value, size, font == "F2")
+    draw_text(commands, center - width / 2, y, value, size, font, color)
+
+
+def outlined_rect(commands, x, y, w, h, fill, width=3):
+    commands.append(color_cmd(fill))
+    commands.append(color_cmd(INK, True))
+    commands.append(f"{width:.2f} w {x:.2f} {y:.2f} {w:.2f} {h:.2f} re B\n")
+
+
+def starburst(commands, cx, cy, outer, inner, points, fill):
+    commands.append(color_cmd(fill))
+    commands.append(color_cmd(INK, True))
+    commands.append("4.00 w")
+    for index in range(points * 2):
+        angle = math.pi * index / points - math.pi / 2
+        radius = outer if index % 2 == 0 else inner
+        x = cx + math.cos(angle) * radius
+        y = cy + math.sin(angle) * radius
+        commands.append(f"{x:.2f} {y:.2f} {'m' if index == 0 else 'l'}\n")
+    commands.append("h B\n")
+
+
+def pop_art_monster(commands):
+    outlined_rect(commands, 110, 100, 140, 62, WHITE)
+    draw_text(commands, 132, 126, "ABO", 22, "F2", INK)
+    commands.append(line(132, 144, 228, 144, INK, 2))
+    commands.append(line(132, 154, 210, 154, INK, 2))
+    polygon([(150, 220), (140, 255), (165, 230)], INK)
+    polygon([(210, 220), (220, 255), (195, 230)], INK)
+    commands.append(circle(180, 190, 45, INK))
+    commands.append(circle(162, 202, 11, WHITE))
+    commands.append(circle(198, 202, 11, WHITE))
+    commands.append(circle(164, 202, 4, INK))
+    commands.append(circle(200, 202, 4, INK))
+    commands.append(color_cmd(WHITE))
+    commands.append(color_cmd(INK, True))
+    commands.append("3.00 w 140.00 160.00 m 220.00 160.00 l 205.00 138.00 l 155.00 138.00 l h B\n")
+    polygon([(155, 160), (165, 160), (160, 145)], INK)
+    polygon([(175, 160), (185, 160), (180, 145)], INK)
+    polygon([(195, 160), (205, 160), (200, 145)], INK)
+
+
+def pop_art_cover_page(page):
+    commands = [rect(0, 0, PAGE_W, PAGE_H, PINK)]
+    for row in range(3):
+        for col in range(3):
+            commands.append(circle(22 + col * 12, 520 + row * 12, 2.5, DARK_PINK))
+            commands.append(circle(302 + col * 12, 82 + row * 12, 2.5, DARK_PINK))
+    starburst(commands, 180, 430, 125, 95, 14, YELLOW)
+    draw_centered_text(commands, 405, "ZACK!", 64, "F2", INK)
+    draw_centered_text(commands, 350, "WEG DAMIT!", 24, "F2", INK)
+    pop_art_monster(commands)
+    commands.append(rect(10, 10, 340, 50, WHITE))
+    commands.append(line(10, 60, 350, 60, INK, 3))
+    draw_text(commands, 28, 40, "WENIGER ABBUCHEN. MEHR LEBEN.", 9, "F2", INK)
+    draw_text(commands, 28, 24, "DER ABO- & VERTRAGS-KILLER | 120 SEITEN | 5 × 8 INCH", 7, "F1", INK)
+    commands.append(rect(0, 0, PAGE_W, 10, INK))
+    commands.append(rect(0, PAGE_H - 10, PAGE_W, 10, INK))
+    commands.append(rect(0, 0, 10, PAGE_H, INK))
+    commands.append(rect(PAGE_W - 10, 0, 10, PAGE_H, INK))
     return "".join(commands)
 
 
 def cover_page(page, number, mono=False):
     if not mono:
-        return magical_cover_page(page)
+        return pop_art_cover_page(page)
     commands = [rect(0, 0, PAGE_W, PAGE_H, WHITE)]
     commands.append(rect(0, 0, PAGE_W, 18, INK))
     draw_text(commands, 28, 532, "DER ABO- & VERTRAGS-KILLER", 9, "F2", INK)
@@ -884,7 +916,7 @@ def cover_page(page, number, mono=False):
         y -= 14
     commands.append(rect(28, 214, 142, 28, LIGHT_GREY))
     draw_text(commands, 38, 224, "DEIN ABO-CHECK", 9, "F2", INK)
-    draw_mascot(commands, 268, 100, 1.55, mono=True)
+    draw_mascot(commands, 268, 100, 1.55)
     y = 150
     for field in page["fields"]:
         draw_text(commands, 28, y, field, 8, "F2", INK)
@@ -916,7 +948,7 @@ def section_page(page, number):
         for row in note_rows:
             draw_text(commands, 46, ny, row, 10, "F2", WHITE)
             ny -= 14
-    draw_mascot(commands, 278, 62, 0.85, mono=True)
+    draw_mascot(commands, 278, 62, 0.85)
     draw_text(commands, 32, 34, "ZACK! WEG DAMIT!", 8, "F2", INK)
     draw_text(commands, 292, 34, f"{number:03d} / {TOTAL_PAGES}", 8, "F1", GREY)
     return "".join(commands)
@@ -934,7 +966,7 @@ def final_page(page, number):
     for block in page["body"]:
         y = draw_wrapped(commands, 28, y, block, 11, 296, 16, "F1", INK)
         y -= 8
-    draw_mascot(commands, 266, 190, 1.25, mono=True)
+    draw_mascot(commands, 266, 190, 1.25)
     for field in page["fields"]:
         draw_text(commands, 28, y, field, 9, "F2", INK)
         commands.append(line(28, y - 12, 220, y - 12, INK, 0.8))
@@ -963,22 +995,23 @@ def page_stream(page, number):
 
 
 def back_cover_page(number=2):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, INK)]
-    commands.append(circle(268, 112, 120, PURPLE))
-    commands.append(circle(268, 112, 88, DARK_PINK))
-    commands.append(circle(268, 112, 58, TURQUOISE))
-    draw_text(commands, 28, 532, "ZACK! WEG DAMIT!", 9, "F2", TURQUOISE)
-    draw_text(commands, 28, 460, "DEIN GELD.", 36, "F2", YELLOW)
-    draw_text(commands, 28, 416, "DEINE REGELN.", 36, "F2", PINK)
+    commands = [rect(0, 0, PAGE_W, PAGE_H, TURQUOISE)]
+    draw_text(commands, 28, 500, "DEIN GELD.", 38, "F2", INK)
+    draw_text(commands, 28, 452, "DEINE REGELN.", 38, "F2", INK)
     body = "120 Seiten mit Abo-Check, Fristenkalender, Kündigungsvorlagen und 30-Tage-Plan."
-    y = 350
+    y = 370
     for row in wrap_text(body, 11, 290):
-        draw_text(commands, 28, y, row, 11, "F1", WHITE)
+        draw_text(commands, 28, y, row, 11, "F1", INK)
         y -= 16
-    commands.append(rect(28, 254, 230, 30, YELLOW))
-    draw_text(commands, 38, 264, "SCHWARZ-WEISS INNENLEBEN", 9, "F2", INK)
-    draw_mascot(commands, 268, 100, 1.55, glow=True)
-    draw_text(commands, 28, 34, "120 SEITEN | 5 × 8 INCH", 7.5, "F2", TURQUOISE)
+    commands.append(rect(28, 274, 230, 30, YELLOW))
+    draw_text(commands, 38, 284, "SCHWARZ-WEISS INNENLEBEN", 9, "F2", INK)
+    starburst(commands, 270, 130, 62, 46, 12, PINK)
+    draw_centered_text(commands, 118, "ZACK!", 24, "F2", INK, center=270)
+    draw_text(commands, 28, 34, "120 SEITEN | 5 × 8 INCH", 7.5, "F2", INK)
+    commands.append(rect(0, 0, PAGE_W, 10, INK))
+    commands.append(rect(0, PAGE_H - 10, PAGE_W, 10, INK))
+    commands.append(rect(0, 0, 10, PAGE_H, INK))
+    commands.append(rect(PAGE_W - 10, 0, 10, PAGE_H, INK))
     return "".join(commands)
 
 

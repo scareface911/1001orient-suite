@@ -1,6 +1,6 @@
 # ZACK! WEG DAMIT! – Der Abo- & Vertrags-Killer
 
-Aktuelle Version für eine jüngere, digitale Zielgruppe: neonfarbiges Kult-Cover, strikt schwarz-weißes Innenleben und eine direkte, humorvolle Textsprache.
+Aktuelle Version für eine jüngere, digitale Zielgruppe: schrilles Pop-Art-Cover, strikt schwarz-weißes Innenleben und eine direkte, humorvolle Textsprache.
 
 ## Druckdateien
 
