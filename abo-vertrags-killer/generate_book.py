@@ -67,7 +67,7 @@ add("Welcher Abo-Typ bist du?", "REALITY-CHECK", [
     "2. Dein Kontoauszug: aufgeräumt oder Abo-Dschungel?",
     "3. Neues Abo? Nur mit Plan oder spontan?",
     "4. Kündigen: sofort erledigt oder auf später verschoben?",
-], fields=["Dein Abo-Typ", "Dein nächster Move"], accent="pink")
+], fields=["Dein Abo-Typ", "Dein nächster Move"], note="Typ A: Abo-Jäger | Typ B: Kosten-Checker | Typ C: Impuls-Käufer | Typ D: Kündigungs-Profi", accent="pink")
 
 add("01 / DEIN ABO-RADAR", "BESTANDSAUFNAHME", [
     "Ziel dieser Seite: Du erkennst, was tatsächlich monatlich abbucht.",
@@ -111,12 +111,12 @@ for start in (1, 4, 7, 10):
     }, accent="turquoise" if start % 2 else "pink")
 
 add("Genutzt oder nur dabei?", "NUTZUNGS-CHECK", [
-    "Trage ein, wann du das Angebot zuletzt wirklich genutzt hast.",
+    "Wann hast du das Angebot zuletzt wirklich genutzt?",
 ], table={
     "headers": ["Angebot", "Zuletzt genutzt", "Entscheidung"],
     "rows": [["", "", ""] for _ in range(6)],
     "widths": [0.40, 0.30, 0.30],
-}, note="Entscheidung: behalten, downgraden, pausieren oder kündigen.", accent="yellow")
+}, note="Entscheidung: behalten, günstiger machen, pausieren oder kündigen.", accent="yellow")
 
 add("Familien- und Mitnutzer-Check", "GEMEINSAMKEITEN KLÄREN", [
     "- Wer nutzt welches Konto?",
@@ -131,7 +131,7 @@ add("Jahresabofalle", "VERLÄNGERUNG IM BLICK", [
 ], fields=["Anbieter", "Bestelldatum", "Verlängerung", "Letzte Kündigungsmöglichkeit"], accent="turquoise")
 
 add("Dein erster Move", "ERSTER SIEG", [
-    "Wähle einen Vertrag, den du sofort kündigen kannst.",
+    "Wähle einen Vertrag, den du sofort loswerden kannst.",
     "Ein einfacher Vertrag raus, sofort mehr Kontrolle.",
 ], fields=["Anbieter", "Kündigungsfrist", "Geplanter Termin", "Gesparter Betrag"], note="Erster Sieg zuerst. Der Rest wird leichter.", accent="yellow", mascot=True)
 
@@ -158,8 +158,8 @@ for index, (first, second) in enumerate(calendar_pairs):
     }, accent="turquoise" if index % 2 == 0 else "pink")
 
 add("Fristen-Falle", "DREI HÄUFIGE FALLEN", [
-    "- Kündigungsfrist endet am letzten Tag der Vertragslaufzeit.",
-    "- Der Zugang bei der Firma zählt, nicht nur das Absendedatum.",
+    "- Die Kündigungsfrist endet oft am letzten Tag der Laufzeit.",
+    "- Entscheidend ist oft der Eingang beim Anbieter, nicht das Absendedatum.",
     "- Automatisch verlängernde Verträge brauchen eine feste Erinnerung.",
 ], note="Im Zweifel früher kündigen und den Eingangsnachweis behalten.", accent="yellow")
 
@@ -183,7 +183,7 @@ add("Vertragslaufzeit entziffern", "BEGRIFFE CHECKEN", [
 
 add("Frist verpasst?", "PLAN B", [
     "- Vertrag bis zum regulären Ende nutzen und nächste Erinnerung setzen.",
-    "- Anbieter um eine Kulanz oder ein Sonderkündigungsrecht bitten.",
+    "- Beim Anbieter um Kulanz oder ein Sonderkündigungsrecht bitten.",
     "- Alternativen vergleichen, bevor du etwas Neues abschließt.",
     "- Keine vorschnellen Doppelverträge.",
 ], fields=["Anbieter", "Neues Enddatum", "Nächste Erinnerung"], accent="turquoise")
@@ -244,14 +244,14 @@ add("Anruf-Skript", "KUNDENSERVICE", [
 add("Chat-Skript", "KUNDENSERVICE", [
     "Hallo, ich möchte meinen Vertrag [Produkt] mit der Kundennummer [Nummer] zum [Datum] kündigen.",
     "Bitte senden Sie mir die Bestätigung und das Enddatum im Chat oder per E-Mail.",
-    "Falls ein Binding-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.",
+    "Falls ein Bleib-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.",
 ], accent="pink")
 
-add("Binding-Angebot?", "DEIN FILTER", [
-    "- Nutze ich das Angebot in den nächsten drei Monaten?",
+add("Bleib-Angebot?", "DEIN FILTER", [
+    "- Brauche ich das Angebot in den nächsten drei Monaten?",
     "- Ist der neue Preis wirklich besser als ein Wechsel?",
-    "- Bleibt die Kündigungsmöglichkeit klar dokumentiert?",
-    "- Will ich das überhaupt, oder nur kurz nicht kündigen?",
+    "- Ist die Kündigungsmöglichkeit klar dokumentiert?",
+    "- Will ich das wirklich, oder nur kurz nicht kündigen?",
 ], fields=["Angebot", "Mein Beschluss"], accent="turquoise")
 
 add("Zugang sichern", "VOR DER KÜNDIGUNG", [
@@ -338,13 +338,13 @@ add("Günstiger statt raus", "KLEINER TARIF", [
     "Vergleiche Preis, Limits und Kündigungsbedingungen.",
 ], fields=["Aktueller Tarif", "Günstigerer Tarif", "Ersparnis"], accent="yellow")
 
-add("Add-on-Audit", "EXTRAS AUSBAUEN", [
+add("Extras-Check", "EXTRAS CHECKEN", [
     "[ ] Cloud-Speicher",
     "[ ] Versicherungen im Shop",
     "[ ] Premium Support",
     "[ ] Zusätzliche Lizenzen oder Geräte",
     "[ ] Optionen zur automatischen Verlängerung",
-], note="Jedes Add-on braucht einen Grund, der dich überzeugt.", accent="pink")
+], note="Jedes Extra braucht einen Grund, der dich überzeugt.", accent="pink")
 
 add("Rabattfalle", "NUR WEIL BILLIG?", [
     "- Brauche ich das Produkt auch ohne Rabatt?",
@@ -353,8 +353,8 @@ add("Rabattfalle", "NUR WEIL BILLIG?", [
     "- Kann ich später leicht wechseln?",
 ], accent="turquoise")
 
-add("Probeabofalle", "TRIAL IM KALENDER", [
-    "Trage Start, Ende und Erinnerung zur Kündigung eines Probeabos ein.",
+add("Free Trial? Nicht mit dir.", "FREE TRIAL IM KALENDER", [
+    "Trage Start, Ende und Erinnerung eines Probeabos ein.",
     "Entscheide vor Ablauf, nicht nach der ersten Abbuchung.",
 ], fields=["Anbieter", "Start", "Ende", "Erinnerung zur Kündigung"], accent="yellow")
 
@@ -464,18 +464,21 @@ add("Router & Hardware-Leasing", "GERÄTEKOSTEN", [
     "Prüfe Kauf, Leasing, Rückgabe und Rücksendekosten.",
 ], fields=["Gerät", "Monatliche Gebühr", "Rückgabe bis", "Rücksendekosten"], accent="pink")
 
-add("Versicherungen: Doppelt?", "DECKUNG PRÜFEN", [
-    "[ ] Gleiche Risiken mehrfach versichert?",
-    "[ ] Pflicht oder freiwillig?",
-    "[ ] Selbstbeteiligung und Leistungen vergleichen",
-    "[ ] Bestehende Deckungen über andere Verträge prüfen",
-], note="Keine Kündigung ohne Prüfung der neuen Absicherung.", accent="turquoise")
+add("Abo-Fallen im Internet", "FREE TRIALS & AUTO-RENEWAL", [
+    "[ ] Free Trials mit automatischer Verlängerung",
+    "[ ] In-Game-Käufe und virtuelle Währungen",
+    "[ ] Cloud-Speicher und Premium-Add-ons",
+    "[ ] Social-Media- und News-Abonnements",
+    "[ ] Shopping- und Lieferdienste",
+], note="Prüfe jedes Abo auf Preis, Nutzung und Kündigungsfrist.", accent="turquoise")
 
-add("Versicherungs-Lücken-Check", "VOR DEM WECHSEL", [
-    "- Welche Schäden oder Personen sind abgedeckt?",
-    "- Gibt es Wartezeiten oder Ausschlüsse?",
-    "- Passt die Versicherung zu deinem aktuellen Leben?",
-], fields=["Offene Frage", "Antwort oder Fachkontakt"], accent="yellow")
+add("Free-Trial-Calendar", "START, ENDE, ENTSCHEIDUNG", [
+    "Trage Probeabos ein und entscheide vor dem ersten Abbuchen.",
+], table={
+    "headers": ["Anbieter", "Start", "Ende", "Entscheidung"],
+    "rows": [["", "", "", ""] for _ in range(4)],
+    "widths": [0.30, 0.20, 0.20, 0.30],
+}, accent="yellow")
 
 add("Gaming, Clubs & Mitgliedschaften", "WEITERE LAUFENDE ZAHLUNGEN", [
     "Erfasse auch Zahlungen, die nicht klassisch als Abo gelten.",
@@ -501,36 +504,36 @@ add("06 / 30 TAGE WENIGER ABO-STRESS", "DEIN 30-TAGE-DEAL", [
 ], note="Pro Tag reichen 15 bis 30 Minuten.", accent="pink", mascot=True, style="section")
 
 challenge_pages = [
-    (1, "Start & Ziel", "Nimm dir das Buch, wähle dein Sparziel und lege deinen Stift bereit.", "Mein Ziel"),
-    (2, "Kontoauszug-Safari", "Gehe die letzten drei Kontoauszüge durch und markiere wiederkehrende Zahlungen.", "Neue Funde"),
+    (1, "Start & Ziel", "Nimm dir das Buch, wähle dein Sparziel und starte.", "Mein Ziel"),
+    (2, "Kontoauszug-Safari", "Gehe die letzten drei Kontoauszüge durch und markiere alle wiederkehrenden Zahlungen.", "Neue Funde"),
     (3, "Abo-Inventur Teil 1", "Trage die ersten neun Verträge mit Betrag, Intervall und Frist ein.", "Erfasste Verträge"),
     (4, "Abo-Inventur Teil 2", "Ergänze die restlichen Verträge und prüfe doppelte oder kleine Beträge.", "Erfasste Verträge"),
-    (5, "Fristen und Erinnerungen", "Trage alle Kündigungsfristen in deinen Kalender und setze erste Erinnerungen.", "Eingetragene Fristen"),
-    (6, "Erster Move", "Kündige einen einfachen Vertrag und speichere den Versandnachweis.", "Gesparter Betrag"),
-    (7, "Wochen-Check", "Prüfe offene Punkte, überweise gespartes Geld und plane die nächste Aktion.", "Wocheneffekt"),
-    (8, "Vorlagen fertigmachen", "Passe E-Mail oder Briefvorlage an und sammle Kontaktdaten.", "Vorbereitete Verträge"),
-    (9, "Kündigungen Teil 1", "Versende die nächsten zwei Kündigungen und sichere die Bestätigungen.", "Versendete Kündigungen"),
+    (5, "Fristen und Erinnerungen", "Trage alle Fristen ein und setze erste Erinnerungen.", "Eingetragene Fristen"),
+    (6, "Erster Move", "Kündige einen einfachen Vertrag und sichere den Nachweis.", "Gesparter Betrag"),
+    (7, "Wochen-Check", "Prüfe offene Punkte, überweise gespartes Geld und plane den nächsten Schritt.", "Wocheneffekt"),
+    (8, "Vorlagen fertigmachen", "Passe die Vorlagen an und sammle die Kontaktdaten.", "Vorbereitete Verträge"),
+    (9, "Kündigungen Teil 1", "Versende zwei Kündigungen und sichere die Bestätigungen.", "Versendete Kündigungen"),
     (10, "Kündigungen Teil 2", "Schließe die restlichen geplanten Kündigungen ab.", "Bestätigte Kündigungen"),
-    (11, "Binding-Angebot checken", "Entscheide sachlich über Angebote und dokumentiere deinen Beschluss.", "Entscheidungen"),
+    (11, "Bleib-Angebot checken", "Entscheide sachlich über Bleib-Angebote und notiere deinen Beschluss.", "Entscheidungen"),
     (12, "Nachweise & Zugang", "Sichere Bestätigungen, Datenexporte und wichtige Zugänge.", "Offene Dokumente"),
     (13, "Spar-Überweisung", "Überweise die gesparten Beträge auf dein Sparkonto.", "Überwiesener Betrag"),
-    (14, "Halbzeit-Check", "Vergleiche Ist-Zustand und Ziel. Wähle die drei wichtigsten Restpunkte.", "Drei Restpunkte"),
+    (14, "Halbzeit-Check", "Vergleiche Ist und Ziel. Wähle die drei wichtigsten Restpunkte.", "Drei Restpunkte"),
     (15, "Stromtarif-Check", "Vergleiche Grundpreis, Arbeitspreis und Laufzeit mit deinem Verbrauch.", "Nächster Tarifschritt"),
     (16, "Handy-Check", "Prüfe Datenvolumen, Drosselung, Gerät und Kündigungsfrist.", "Handy-Entscheidung"),
     (17, "Internet & TV", "Vergleiche Geschwindigkeit, Pakete, Installation und Umzugskonditionen.", "Internet-Entscheidung"),
-    (18, "Versicherungen & Clubs", "Prüfe doppelte Deckungen, Lücken und nicht klassische Mitgliedschaften.", "Offene Prüfungen"),
-    (19, "Verbleibendes optimieren", "Wechsle zu einem günstigeren Tarif, pausiere oder kündige die weniger genutzten Angebote.", "Optimierte Verträge"),
+    (18, "Abo-Fallen im Internet", "Prüfe Free Trials, In-Game-Käufe, Cloud-Add-ons und Social-Media-Abos.", "Offene Prüfungen"),
+    (19, "Verbleibendes optimieren", "Wechsle, pausiere oder kündige die weniger genutzten Angebote.", "Optimierte Verträge"),
     (20, "Jahresverträge", "Prüfe Verlängerungstermine und entscheide vor der automatischen Verlängerung.", "Jahresentscheidungen"),
     (21, "Erinnerungssystem", "Richte für alle verbleibenden Verträge drei Erinnerungen ein.", "Aktive Erinnerungen"),
     (22, "Wechsel oder verhandeln", "Starte passende Tarifwechsel oder bitte um bessere Konditionen für Bestandskunden.", "Gestartete Wechsel"),
     (23, "Rest kündigen", "Beende die letzten beschlossenen Verträge und sichere den Nachweis.", "Beendete Verträge"),
     (24, "Dokumente ordnen", "Lege einen Ordner für Verträge, Kündigungen und Bestätigungen an.", "Vollständiger Ordner"),
-    (25, "Effekt berechnen", "Vergleiche deine Abo-Kosten vorher und nachher und berechne den Jahreseffekt.", "Monatseffekt"),
+    (25, "Effekt berechnen", "Vergleiche deine Abo-Kosten und berechne den Jahreseffekt.", "Monatseffekt"),
     (26, "Nächsten Check setzen", "Lege den nächsten monatlichen Check in deinen Kalender.", "Nächster Check"),
     (27, "Family & Friends", "Teile nützliche Vorlagen mit Personen, die denselben Check brauchen.", "Geteilte Ressourcen"),
-    (28, "Ein Tag ohne neues Abo", "Verzichte an einem Tag auf neue Abos und nutze bestehende Angebote.", "Vermiedene Käufe"),
+    (28, "Ein Tag ohne neues Abo", "Ein Tag ohne neues Abo. Nutze das, was du schon hast.", "Vermiedene Käufe"),
     (29, "Finale Kontrolle", "Prüfe Tracker, Kontobewegungen, Bestätigungen und offene Fristen.", "Offene Punkte"),
-    (30, "Feier & nächster Check", "Feiere den Effekt, überweise das Geld und starte das monatliche System.", "Nächstes Ziel"),
+    (30, "Feier & nächster Check", "Feiere den Effekt, überweise das Geld und starte deinen Monats-Check.", "Nächstes Ziel"),
 ]
 for number, title, task, field in challenge_pages:
     add(f"Tag {number}: {title}", f"30-TAGE-CHECK / TAG {number:02d}", [task], fields=[field, "Erledigt am"], accent="turquoise" if number % 2 == 0 else "pink")

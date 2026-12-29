@@ -66,6 +66,8 @@ ____________________
 
 ____________________
 
+> Typ A: Abo-Jäger | Typ B: Kosten-Checker | Typ C: Impuls-Käufer | Typ D: Kündigungs-Profi
+
 ## Seite 5: 01 / DEIN ABO-RADAR
 
 **BESTANDSAUFNAHME**
@@ -186,7 +188,7 @@ Anbieter, Betrag, Intervall, Verlängerungsdatum und Kündigungsfrist eintragen.
 
 **NUTZUNGS-CHECK**
 
-Trage ein, wann du das Angebot zuletzt wirklich genutzt hast.
+Wann hast du das Angebot zuletzt wirklich genutzt?
 
 | Angebot | Zuletzt genutzt | Entscheidung |
 | --- | --- | --- |
@@ -197,7 +199,7 @@ Trage ein, wann du das Angebot zuletzt wirklich genutzt hast.
 |  |  |  |
 |  |  |  |
 
-> Entscheidung: behalten, downgraden, pausieren oder kündigen.
+> Entscheidung: behalten, günstiger machen, pausieren oder kündigen.
 
 ## Seite 14: Familien- und Mitnutzer-Check
 
@@ -251,7 +253,7 @@ ____________________
 
 **ERSTER SIEG**
 
-Wähle einen Vertrag, den du sofort kündigen kannst.
+Wähle einen Vertrag, den du sofort loswerden kannst.
 
 Ein einfacher Vertrag raus, sofort mehr Kontrolle.
 
@@ -383,9 +385,9 @@ Trage pro Monat die Verträge ein, die hier enden oder verlängert werden.
 
 **DREI HÄUFIGE FALLEN**
 
-- Kündigungsfrist endet am letzten Tag der Vertragslaufzeit.
+- Die Kündigungsfrist endet oft am letzten Tag der Laufzeit.
 
-- Der Zugang bei der Firma zählt, nicht nur das Absendedatum.
+- Entscheidend ist oft der Eingang beim Anbieter, nicht das Absendedatum.
 
 - Automatisch verlängernde Verträge brauchen eine feste Erinnerung.
 
@@ -457,7 +459,7 @@ ____________________
 
 - Vertrag bis zum regulären Ende nutzen und nächste Erinnerung setzen.
 
-- Anbieter um eine Kulanz oder ein Sonderkündigungsrecht bitten.
+- Beim Anbieter um Kulanz oder ein Sonderkündigungsrecht bitten.
 
 - Alternativen vergleichen, bevor du etwas Neues abschließt.
 
@@ -609,19 +611,19 @@ Hallo, ich möchte meinen Vertrag [Produkt] mit der Kundennummer [Nummer] zum [D
 
 Bitte senden Sie mir die Bestätigung und das Enddatum im Chat oder per E-Mail.
 
-Falls ein Binding-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.
+Falls ein Bleib-Angebot nötig ist: Ich entscheide nach Preis und Nutzen, nicht unter Druck.
 
-## Seite 38: Binding-Angebot?
+## Seite 38: Bleib-Angebot?
 
 **DEIN FILTER**
 
-- Nutze ich das Angebot in den nächsten drei Monaten?
+- Brauche ich das Angebot in den nächsten drei Monaten?
 
 - Ist der neue Preis wirklich besser als ein Wechsel?
 
-- Bleibt die Kündigungsmöglichkeit klar dokumentiert?
+- Ist die Kündigungsmöglichkeit klar dokumentiert?
 
-- Will ich das überhaupt, oder nur kurz nicht kündigen?
+- Will ich das wirklich, oder nur kurz nicht kündigen?
 
 **Angebot:**
 
@@ -875,9 +877,9 @@ ____________________
 
 ____________________
 
-## Seite 53: Add-on-Audit
+## Seite 53: Extras-Check
 
-**EXTRAS AUSBAUEN**
+**EXTRAS CHECKEN**
 
 [ ] Cloud-Speicher
 
@@ -889,7 +891,7 @@ ____________________
 
 [ ] Optionen zur automatischen Verlängerung
 
-> Jedes Add-on braucht einen Grund, der dich überzeugt.
+> Jedes Extra braucht einen Grund, der dich überzeugt.
 
 ## Seite 54: Rabattfalle
 
@@ -903,11 +905,11 @@ ____________________
 
 - Kann ich später leicht wechseln?
 
-## Seite 55: Probeabofalle
+## Seite 55: Free Trial? Nicht mit dir.
 
-**TRIAL IM KALENDER**
+**FREE TRIAL IM KALENDER**
 
-Trage Start, Ende und Erinnerung zur Kündigung eines Probeabos ein.
+Trage Start, Ende und Erinnerung eines Probeabos ein.
 
 Entscheide vor Ablauf, nicht nach der ersten Abbuchung.
 
@@ -1216,37 +1218,34 @@ ____________________
 
 ____________________
 
-## Seite 73: Versicherungen: Doppelt?
+## Seite 73: Abo-Fallen im Internet
 
-**DECKUNG PRÜFEN**
+**FREE TRIALS & AUTO-RENEWAL**
 
-[ ] Gleiche Risiken mehrfach versichert?
+[ ] Free Trials mit automatischer Verlängerung
 
-[ ] Pflicht oder freiwillig?
+[ ] In-Game-Käufe und virtuelle Währungen
 
-[ ] Selbstbeteiligung und Leistungen vergleichen
+[ ] Cloud-Speicher und Premium-Add-ons
 
-[ ] Bestehende Deckungen über andere Verträge prüfen
+[ ] Social-Media- und News-Abonnements
 
-> Keine Kündigung ohne Prüfung der neuen Absicherung.
+[ ] Shopping- und Lieferdienste
 
-## Seite 74: Versicherungs-Lücken-Check
+> Prüfe jedes Abo auf Preis, Nutzung und Kündigungsfrist.
 
-**VOR DEM WECHSEL**
+## Seite 74: Free-Trial-Calendar
 
-- Welche Schäden oder Personen sind abgedeckt?
+**START, ENDE, ENTSCHEIDUNG**
 
-- Gibt es Wartezeiten oder Ausschlüsse?
+Trage Probeabos ein und entscheide vor dem ersten Abbuchen.
 
-- Passt die Versicherung zu deinem aktuellen Leben?
-
-**Offene Frage:**
-
-____________________
-
-**Antwort oder Fachkontakt:**
-
-____________________
+| Anbieter | Start | Ende | Entscheidung |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 
 ## Seite 75: Gaming, Clubs & Mitgliedschaften
 
@@ -1294,7 +1293,7 @@ Woche 4: Kontrollieren und System etablieren.
 
 **30-TAGE-CHECK / TAG 01**
 
-Nimm dir das Buch, wähle dein Sparziel und lege deinen Stift bereit.
+Nimm dir das Buch, wähle dein Sparziel und starte.
 
 **Mein Ziel:**
 
@@ -1308,7 +1307,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 02**
 
-Gehe die letzten drei Kontoauszüge durch und markiere wiederkehrende Zahlungen.
+Gehe die letzten drei Kontoauszüge durch und markiere alle wiederkehrenden Zahlungen.
 
 **Neue Funde:**
 
@@ -1350,7 +1349,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 05**
 
-Trage alle Kündigungsfristen in deinen Kalender und setze erste Erinnerungen.
+Trage alle Fristen ein und setze erste Erinnerungen.
 
 **Eingetragene Fristen:**
 
@@ -1364,7 +1363,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 06**
 
-Kündige einen einfachen Vertrag und speichere den Versandnachweis.
+Kündige einen einfachen Vertrag und sichere den Nachweis.
 
 **Gesparter Betrag:**
 
@@ -1378,7 +1377,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 07**
 
-Prüfe offene Punkte, überweise gespartes Geld und plane die nächste Aktion.
+Prüfe offene Punkte, überweise gespartes Geld und plane den nächsten Schritt.
 
 **Wocheneffekt:**
 
@@ -1392,7 +1391,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 08**
 
-Passe E-Mail oder Briefvorlage an und sammle Kontaktdaten.
+Passe die Vorlagen an und sammle die Kontaktdaten.
 
 **Vorbereitete Verträge:**
 
@@ -1406,7 +1405,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 09**
 
-Versende die nächsten zwei Kündigungen und sichere die Bestätigungen.
+Versende zwei Kündigungen und sichere die Bestätigungen.
 
 **Versendete Kündigungen:**
 
@@ -1430,11 +1429,11 @@ ____________________
 
 ____________________
 
-## Seite 88: Tag 11: Binding-Angebot checken
+## Seite 88: Tag 11: Bleib-Angebot checken
 
 **30-TAGE-CHECK / TAG 11**
 
-Entscheide sachlich über Angebote und dokumentiere deinen Beschluss.
+Entscheide sachlich über Bleib-Angebote und notiere deinen Beschluss.
 
 **Entscheidungen:**
 
@@ -1476,7 +1475,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 14**
 
-Vergleiche Ist-Zustand und Ziel. Wähle die drei wichtigsten Restpunkte.
+Vergleiche Ist und Ziel. Wähle die drei wichtigsten Restpunkte.
 
 **Drei Restpunkte:**
 
@@ -1528,11 +1527,11 @@ ____________________
 
 ____________________
 
-## Seite 95: Tag 18: Versicherungen & Clubs
+## Seite 95: Tag 18: Abo-Fallen im Internet
 
 **30-TAGE-CHECK / TAG 18**
 
-Prüfe doppelte Deckungen, Lücken und nicht klassische Mitgliedschaften.
+Prüfe Free Trials, In-Game-Käufe, Cloud-Add-ons und Social-Media-Abos.
 
 **Offene Prüfungen:**
 
@@ -1546,7 +1545,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 19**
 
-Wechsle zu einem günstigeren Tarif, pausiere oder kündige die weniger genutzten Angebote.
+Wechsle, pausiere oder kündige die weniger genutzten Angebote.
 
 **Optimierte Verträge:**
 
@@ -1630,7 +1629,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 25**
 
-Vergleiche deine Abo-Kosten vorher und nachher und berechne den Jahreseffekt.
+Vergleiche deine Abo-Kosten und berechne den Jahreseffekt.
 
 **Monatseffekt:**
 
@@ -1672,7 +1671,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 28**
 
-Verzichte an einem Tag auf neue Abos und nutze bestehende Angebote.
+Ein Tag ohne neues Abo. Nutze das, was du schon hast.
 
 **Vermiedene Käufe:**
 
@@ -1700,7 +1699,7 @@ ____________________
 
 **30-TAGE-CHECK / TAG 30**
 
-Feiere den Effekt, überweise das Geld und starte das monatliche System.
+Feiere den Effekt, überweise das Geld und starte deinen Monats-Check.
 
 **Nächstes Ziel:**
 
