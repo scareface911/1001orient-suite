@@ -1,6 +1,6 @@
 # ZACK! WEG DAMIT! – Der Abo- & Vertrags-Killer
 
-Aktuelle Version für eine jüngere, digitale Zielgruppe: violett-gelbes Pop-Art-Cover mit echter Display-Typografie und einem reduzierten Contract-Riss, strikt schwarz-weißem Innenleben und einer direkten, humorvollen Textsprache.
+Aktuelle Version für eine jüngere, digitale Zielgruppe: ruhiges Atelier-Cover in Papierweiß und Anthrazit mit einem Vermillion-Akzent, präziser geometrischer Illustration, strikt schwarz-weißem Innenleben und einer direkten, humorvollen Textsprache.
 
 ## Druckdateien
 
@@ -13,7 +13,7 @@ Aktuelle Version für eine jüngere, digitale Zielgruppe: violett-gelbes Pop-Art
 - `manuscript.md`: vollständiges Manuskript
 - `generate_book.py`: Generator für Manuskript und Innenleben, startet zusätzlich den Cover-Generator
 - `generate_cover.py`: Cover-Generator mit ReportLab und echter Display-Typografie
-- `assets/`: Anton und Archivo Black inklusive OFL-Lizenzen
+- `assets/`: IBM Plex Sans inklusive OFL-Lizenz
 - `requirements.txt`: Python-Abhängigkeiten für Cover-PDF und PNG-Vorschau
 - `.gitattributes`: behandelt PDFs und PNGs als Binärdateien
 
