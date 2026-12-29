@@ -7,8 +7,8 @@ from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parent
 W, H = 360, 576
-PURPLE = HexColor('#5A189A')
-YELLOW = HexColor('#FFE600')
+ORANGE = HexColor('#FF4D00')
+CYAN = HexColor('#00E5FF')
 WHITE = HexColor('#FFFFFF')
 INK = HexColor('#000000')
 
@@ -22,13 +22,15 @@ def register_fonts():
 
 
 def draw_front(c):
-    c.setFillColor(PURPLE)
+    c.setFillColor(ORANGE)
     c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(WHITE)
     c.setFont('ArchivoBlack', 9)
     c.drawString(28, 538, 'DER ABO- & VERTRAGS-KILLER')
-    c.setFillColor(YELLOW)
+    c.setFillColor(CYAN)
     c.setFont('Anton', 110)
+    c.drawCentredString(W / 2 + 4, 401, 'ZACK!')
+    c.setFillColor(INK)
     c.drawCentredString(W / 2, 405, 'ZACK!')
     c.setFillColor(WHITE)
     c.setFont('Anton', 52)
@@ -46,7 +48,7 @@ def draw_front(c):
     c.setLineWidth(3)
     c.line(-72, -8, 72, -8)
     c.line(-72, -24, 48, -24)
-    c.setStrokeColor(PURPLE)
+    c.setStrokeColor(ORANGE)
     c.setLineWidth(9)
     p = c.beginPath()
     p.moveTo(7, 62)
@@ -56,7 +58,7 @@ def draw_front(c):
     p.lineTo(11, -36)
     p.lineTo(31, -62)
     c.drawPath(p, fill=0, stroke=1)
-    c.setFillColor(YELLOW)
+    c.setFillColor(CYAN)
     c.setStrokeColor(INK)
     c.setLineWidth(3)
     p = c.beginPath()
@@ -80,7 +82,7 @@ def draw_front(c):
 
 
 def draw_back(c):
-    c.setFillColor(YELLOW)
+    c.setFillColor(CYAN)
     c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(INK)
     c.setFont('Anton', 54)
@@ -98,9 +100,9 @@ def draw_back(c):
     c.setFont('ArchivoBlack', 12)
     c.drawString(40, 248, 'SCHWARZ-WEISS')
     c.drawString(40, 230, 'INNENLEBEN')
-    c.setFillColor(PURPLE)
+    c.setFillColor(ORANGE)
     c.circle(280, 120, 58, fill=1, stroke=0)
-    c.setFillColor(YELLOW)
+    c.setFillColor(INK)
     c.setFont('Anton', 28)
     c.drawCentredString(280, 110, 'ZACK!')
     c.setFillColor(INK)

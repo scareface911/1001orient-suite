@@ -1,6 +1,6 @@
 # ZACK! WEG DAMIT! – Der Abo- & Vertrags-Killer
 
-Aktuelle Version für eine jüngere, digitale Zielgruppe: violettes Pop-Art-Cover mit echter Display-Typografie, strikt schwarz-weißem Innenleben und einer direkten, humorvollen Textsprache.
+Aktuelle Version für eine jüngere, digitale Zielgruppe: neonorange-zyanes Pop-Art-Cover mit echter Display-Typografie, strikt schwarz-weißem Innenleben und einer direkten, humorvollen Textsprache.
 
 ## Druckdateien
 
