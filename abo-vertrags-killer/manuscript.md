@@ -8,7 +8,7 @@ Vollständiges Manuskript für 120 Seiten im Taschenbuchformat 5 × 8 inch (127 
 
 Weniger Abbuchen. Mehr Leben.
 
-Für alle, die ihr Geld lieber selbst bestimmen.
+Das Buch, das deine Abos killt.
 
 **Name:**
 
