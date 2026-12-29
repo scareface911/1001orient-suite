@@ -10,7 +10,6 @@ PAPER = (1.0, 0.985, 0.96)
 WHITE = (1.0, 1.0, 1.0)
 PINK = (1.0, 0.20, 0.55)
 TURQUOISE = (0.05, 0.78, 0.76)
-ELECTRIC_BLUE = (0.05, 0.35, 1.0)
 YELLOW = (1.0, 0.84, 0.25)
 PALE_PINK = (1.0, 0.90, 0.95)
 PALE_TURQUOISE = (0.88, 0.98, 0.98)
@@ -832,75 +831,7 @@ def standard_page(page, number):
     return "".join(commands)
 
 
-def draw_centered_text(commands, y, value, size, font, color, center=PAGE_W / 2):
-    width = text_width(value, size, font == "F2")
-    draw_text(commands, center - width / 2, y, value, size, font, color)
-
-
-def outlined_rect(commands, x, y, w, h, fill, width=3):
-    commands.append(color_cmd(fill))
-    commands.append(color_cmd(INK, True))
-    commands.append(f"{width:.2f} w {x:.2f} {y:.2f} {w:.2f} {h:.2f} re B\n")
-
-
-def rounded_rect(commands, x, y, w, h, r, fill):
-    commands.append(rect(x + r, y, w - 2 * r, h, fill))
-    commands.append(rect(x, y + r, w, h - 2 * r, fill))
-    for cx, cy in [(x + r, y + r), (x + w - r, y + r), (x + r, y + h - r), (x + w - r, y + h - r)]:
-        commands.append(circle(cx, cy, r, fill))
-
-
-def outlined_polygon(commands, points, fill, width=2):
-    commands.append(color_cmd(fill))
-    commands.append(color_cmd(INK, True))
-    commands.append(f"{width:.2f} w")
-    commands.append(f"{points[0][0]:.2f} {points[0][1]:.2f} m\n")
-    for x, y in points[1:]:
-        commands.append(f"{x:.2f} {y:.2f} l\n")
-    commands.append("h B\n")
-
-
-def pop_art_monster(commands):
-    commands.append(circle(260, 70, 92, INK))
-    polygon([(205, 145), (195, 195), (230, 160)], INK)
-    polygon([(315, 145), (325, 195), (290, 160)], INK)
-    outlined_rect(commands, 175, 48, 160, 62, WHITE)
-    draw_text(commands, 195, 76, "ABO", 22, "F2", INK)
-    commands.append(line(195, 64, 315, 64, INK, 2))
-    commands.append(circle(232, 140, 21, WHITE))
-    commands.append(circle(288, 140, 21, WHITE))
-    commands.append(circle(236, 140, 9, INK))
-    commands.append(circle(292, 140, 9, INK))
-    commands.append(circle(239, 144, 3, WHITE))
-    commands.append(circle(295, 144, 3, WHITE))
-    for points in [
-        [(200, 110), (212, 110), (206, 92)],
-        [(230, 110), (242, 110), (236, 92)],
-        [(260, 110), (272, 110), (266, 92)],
-    ]:
-        outlined_polygon(commands, points, WHITE)
-
-
-def pop_art_cover_page(page):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, ELECTRIC_BLUE)]
-    draw_text(commands, 28, 530, "SCHON WIEDER ABO?", 14, "F2", INK)
-    draw_text(commands, 28, 450, "ZACK!", 64, "F2", YELLOW)
-    draw_text(commands, 28, 410, "WEG DAMIT!", 26, "F2", WHITE)
-    draw_text(commands, 28, 382, "DER ABO- & VERTRAGS-KILLER", 9, "F2", INK)
-    rounded_rect(commands, 28, 250, 180, 112, 12, INK)
-    draw_text(commands, 40, 338, "DEIN ABO-CHECK", 10, "F2", YELLOW)
-    for y, value in [(312, "ALLE ABOS AN EINEM ORT"), (290, "FRISTEN IM BLICK"), (268, "KÜNDIGEN IN 3 SCHRITTEN")]:
-        commands.append(circle(42, y + 3, 2, YELLOW))
-        draw_text(commands, 50, y, value, 8, "F1", WHITE)
-    pop_art_monster(commands)
-    draw_text(commands, 28, 34, "ZACK! WEG DAMIT!", 10, "F2", INK)
-    draw_text(commands, 28, 20, "120 SEITEN | 5 × 8 INCH", 7, "F1", INK)
-    return "".join(commands)
-
-
-def cover_page(page, number, mono=False):
-    if not mono:
-        return pop_art_cover_page(page)
+def cover_page(page, number, mono=True):
     commands = [rect(0, 0, PAGE_W, PAGE_H, WHITE)]
     commands.append(rect(0, 0, PAGE_W, 18, INK))
     draw_text(commands, 28, 532, "DER ABO- & VERTRAGS-KILLER", 9, "F2", INK)
@@ -994,24 +925,6 @@ def page_stream(page, number):
     return standard_page(page, number)
 
 
-def back_cover_page(number=2):
-    commands = [rect(0, 0, PAGE_W, PAGE_H, YELLOW)]
-    draw_text(commands, 28, 500, "DEIN GELD.", 38, "F2", INK)
-    draw_text(commands, 28, 452, "DEINE REGELN.", 38, "F2", INK)
-    body = "120 Seiten mit Abo-Check, Fristenkalender, Kündigungsvorlagen und 30-Tage-Plan."
-    y = 370
-    for row in wrap_text(body, 11, 290):
-        draw_text(commands, 28, y, row, 11, "F1", INK)
-        y -= 16
-    rounded_rect(commands, 28, 250, 250, 54, 10, INK)
-    draw_text(commands, 40, 278, "SCHWARZ-WEISS", 12, "F2", WHITE)
-    draw_text(commands, 40, 260, "INNENLEBEN", 12, "F2", WHITE)
-    commands.append(circle(280, 120, 58, ELECTRIC_BLUE))
-    draw_centered_text(commands, 108, "ZACK!", 24, "F2", INK, center=280)
-    draw_text(commands, 28, 34, "120 SEITEN | 5 × 8 INCH", 7.5, "F2", INK)
-    return "".join(commands)
-
-
 def build_pdf(streams):
     count = len(streams)
     objects = [None] * (6 + count * 2)
@@ -1057,10 +970,6 @@ def interior_streams():
     return streams
 
 
-def cover_streams():
-    return [cover_page(PAGES[0], 1), back_cover_page(2)]
-
-
 def field_markdown(field):
     return f"**{field}:**\n\n____________________"
 
@@ -1095,13 +1004,15 @@ def build_markdown():
 
 
 def main():
+    from generate_cover import build_cover
     (ROOT / "manuscript.md").write_text(build_markdown(), encoding="utf-8")
     (ROOT / "ZACK_WEG_DAMIT.pdf").write_bytes(build_pdf(interior_streams()))
-    (ROOT / "ZACK_WEG_DAMIT_COVER.pdf").write_bytes(build_pdf(cover_streams()))
+    cover_pdf, cover_png = build_cover(ROOT)
     print(f"Created {TOTAL_PAGES} interior pages and 2 cover pages")
     print(f"Markdown: {ROOT / 'manuscript.md'}")
     print(f"Interior PDF: {ROOT / 'ZACK_WEG_DAMIT.pdf'}")
-    print(f"Cover PDF: {ROOT / 'ZACK_WEG_DAMIT_COVER.pdf'}")
+    print(f"Cover PDF: {cover_pdf}")
+    print(f"Cover PNG: {cover_png}")
 
 
 if __name__ == "__main__":

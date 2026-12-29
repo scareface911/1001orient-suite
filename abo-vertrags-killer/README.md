@@ -1,22 +1,33 @@
 # ZACK! WEG DAMIT! – Der Abo- & Vertrags-Killer
 
-Aktuelle Version für eine jüngere, digitale Zielgruppe: elektrisches Blau-Gelb-Pop-Art-Cover, strikt schwarz-weißes Innenleben und eine direkte, humorvolle Textsprache.
+Aktuelle Version für eine jüngere, digitale Zielgruppe: violettes Pop-Art-Cover mit echter Display-Typografie, strikt schwarz-weißem Innenleben und einer direkten, humorvollen Textsprache.
 
 ## Druckdateien
 
-- `ZACK_WEG_DAMIT_COVER.pdf`: zwei farbige Cover-Seiten, Vorder- und Rückseite, jeweils 5 × 8 inch
+- `ZACK_WEG_DAMIT_COVER.pdf`: zwei Cover-Seiten, Vorder- und Rückseite, jeweils 5 × 8 inch
+- `ZACK_WEG_DAMIT_COVER.png`: PNG-Vorschau des Vordercovers
 - `ZACK_WEG_DAMIT.pdf`: 120 Seiten schwarz-weißes Innenleben im Format 5 × 8 inch
 
 ## Editierbare Dateien
 
 - `manuscript.md`: vollständiges Manuskript
-- `generate_book.py`: Generator für Manuskript und PDFs, nur mit Python-Standardbibliothek
-- `.gitattributes`: behandelt PDFs als Binärdateien
+- `generate_book.py`: Generator für Manuskript und Innenleben, startet zusätzlich den Cover-Generator
+- `generate_cover.py`: Cover-Generator mit ReportLab und echter Display-Typografie
+- `assets/`: Anton und Archivo Black inklusive OFL-Lizenzen
+- `requirements.txt`: Python-Abhängigkeiten für Cover-PDF und PNG-Vorschau
+- `.gitattributes`: behandelt PDFs und PNGs als Binärdateien
 
 ## Neu erzeugen
 
 ```bash
+python3 -m pip install -r requirements.txt
 python3 generate_book.py
+```
+
+Das Cover kann auch separat neu erzeugt werden:
+
+```bash
+python3 generate_cover.py
 ```
 
 ## Hinweis für die Druckerei
